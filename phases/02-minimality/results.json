@@ -1,0 +1,681 @@
+{
+  "scope": "all labelled binary edge assignments on the four simplicial sphere triangulations with 4-6 vertices, t=sqrt(2); symbolic coarse observer for all 1<t<2 at n=4,5",
+  "censuses": [
+    {
+      "name": "tetrahedron",
+      "vertices": 4,
+      "edges": 6,
+      "faces": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          3
+        ]
+      ],
+      "degree_sequence": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "assignments": 64,
+      "signatures": 54,
+      "ambiguous_unlabelled": 0,
+      "pairs_unlabelled": 0,
+      "ambiguous_labelled": 0,
+      "pairs_labelled": 0,
+      "coarse_symbolic_signatures": 54,
+      "coarse_symbolic_ambiguous_unlabelled": 0,
+      "coarse_symbolic_ambiguous_labelled": 0,
+      "max_independent_angle_error_rad": 8.881784197001252e-16
+    },
+    {
+      "name": "bipyramid",
+      "vertices": 5,
+      "edges": 9,
+      "faces": [
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          0,
+          2,
+          4
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          1,
+          2,
+          4
+        ]
+      ],
+      "degree_sequence": [
+        3,
+        3,
+        4,
+        4,
+        4
+      ],
+      "assignments": 512,
+      "signatures": 370,
+      "ambiguous_unlabelled": 0,
+      "pairs_unlabelled": 0,
+      "ambiguous_labelled": 92,
+      "pairs_labelled": 168,
+      "coarse_symbolic_signatures": 370,
+      "coarse_symbolic_ambiguous_unlabelled": 0,
+      "coarse_symbolic_ambiguous_labelled": 92,
+      "max_independent_angle_error_rad": 1.3322676295501878e-15,
+      "minimum_long_edges_labelled": 2,
+      "witness_labelled": {
+        "A": [
+          [
+            0,
+            3
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        "B": [
+          [
+            0,
+            2
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "observer": [
+          [
+            1,
+            0,
+            1,
+            1,
+            1
+          ],
+          [
+            0,
+            0,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            0
+          ]
+        ],
+        "coeff_A": [
+          [
+            3,
+            0,
+            0
+          ],
+          [
+            1,
+            2,
+            0
+          ],
+          [
+            2,
+            0,
+            0
+          ],
+          [
+            4,
+            -2,
+            0
+          ],
+          [
+            2,
+            0,
+            0
+          ]
+        ],
+        "coeff_B": [
+          [
+            3,
+            0,
+            0
+          ],
+          [
+            1,
+            2,
+            0
+          ],
+          [
+            4,
+            -2,
+            0
+          ],
+          [
+            2,
+            0,
+            0
+          ],
+          [
+            2,
+            0,
+            0
+          ]
+        ],
+        "deficits_degrees_A": [
+          180.0,
+          149.99999999999997,
+          119.99999999999999,
+          149.99999999999997,
+          119.99999999999999
+        ],
+        "deficits_degrees_B": [
+          180.0,
+          149.99999999999997,
+          149.99999999999997,
+          119.99999999999999,
+          119.99999999999999
+        ]
+      }
+    },
+    {
+      "name": "octahedron",
+      "vertices": 6,
+      "edges": 12,
+      "faces": [
+        [
+          0,
+          2,
+          4
+        ],
+        [
+          0,
+          2,
+          5
+        ],
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          0,
+          3,
+          5
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          2,
+          5
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          1,
+          3,
+          5
+        ]
+      ],
+      "degree_sequence": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "assignments": 4096,
+      "signatures": 2757,
+      "ambiguous_unlabelled": 72,
+      "pairs_unlabelled": 144,
+      "ambiguous_labelled": 792,
+      "pairs_labelled": 1488,
+      "coarse_symbolic_signatures": 2569,
+      "coarse_symbolic_ambiguous_unlabelled": 120,
+      "coarse_symbolic_ambiguous_labelled": 859,
+      "max_independent_angle_error_rad": 1.3322676295501878e-15,
+      "minimum_long_edges_unlabelled": 4,
+      "minimum_long_edges_labelled": 3
+    },
+    {
+      "name": "subdivided_bipyramid",
+      "vertices": 6,
+      "edges": 12,
+      "faces": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          0,
+          2,
+          4
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          0,
+          2,
+          5
+        ],
+        [
+          0,
+          3,
+          5
+        ],
+        [
+          2,
+          3,
+          5
+        ]
+      ],
+      "degree_sequence": [
+        3,
+        3,
+        4,
+        4,
+        5,
+        5
+      ],
+      "assignments": 4096,
+      "signatures": 3328,
+      "ambiguous_unlabelled": 266,
+      "pairs_unlabelled": 440,
+      "ambiguous_labelled": 605,
+      "pairs_labelled": 884,
+      "coarse_symbolic_signatures": 2748,
+      "coarse_symbolic_ambiguous_unlabelled": 594,
+      "coarse_symbolic_ambiguous_labelled": 860,
+      "max_independent_angle_error_rad": 1.7763568394002505e-15,
+      "minimum_long_edges_unlabelled": 2,
+      "witness_unlabelled": {
+        "A": [
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "B": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            4
+          ]
+        ],
+        "observer": [
+          [
+            1,
+            1,
+            1,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "coeff_A": [
+          [
+            4,
+            -2,
+            0
+          ],
+          [
+            5,
+            -2,
+            0
+          ],
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            -3,
+            4,
+            0
+          ],
+          [
+            2,
+            0,
+            0
+          ],
+          [
+            3,
+            0,
+            0
+          ]
+        ],
+        "coeff_B": [
+          [
+            4,
+            -2,
+            0
+          ],
+          [
+            5,
+            -2,
+            0
+          ],
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            -1,
+            2,
+            0
+          ],
+          [
+            2,
+            0,
+            0
+          ],
+          [
+            1,
+            2,
+            0
+          ]
+        ],
+        "deficits_degrees_A": [
+          149.99999999999997,
+          210.00000000000003,
+          59.99999999999999,
+          0.0,
+          119.99999999999999,
+          180.0
+        ],
+        "deficits_degrees_B": [
+          149.99999999999997,
+          210.00000000000003,
+          59.99999999999999,
+          30.000000000000004,
+          119.99999999999999,
+          149.99999999999997
+        ]
+      },
+      "minimum_long_edges_labelled": 2
+    }
+  ],
+  "two_long_edge_family": {
+    "A": [
+      [
+        0,
+        5
+      ],
+      [
+        3,
+        4
+      ]
+    ],
+    "B": [
+      [
+        0,
+        4
+      ],
+      [
+        3,
+        5
+      ]
+    ],
+    "observer": [
+      [
+        1,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "coeff_A": [
+      [
+        2,
+        0,
+        0
+      ],
+      [
+        1,
+        2,
+        0
+      ],
+      [
+        -1,
+        2,
+        0
+      ],
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        4,
+        -2,
+        0
+      ],
+      [
+        5,
+        -2,
+        0
+      ]
+    ],
+    "coeff_B": [
+      [
+        2,
+        0,
+        0
+      ],
+      [
+        3,
+        0,
+        0
+      ],
+      [
+        -3,
+        4,
+        0
+      ],
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        4,
+        -2,
+        0
+      ],
+      [
+        5,
+        -2,
+        0
+      ]
+    ]
+  },
+  "labelled_bipyramid_family": {
+    "A": [
+      [
+        0,
+        3
+      ],
+      [
+        2,
+        4
+      ]
+    ],
+    "B": [
+      [
+        0,
+        2
+      ],
+      [
+        3,
+        4
+      ]
+    ],
+    "observer": [
+      [
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        0
+      ]
+    ],
+    "coeff_A": [
+      [
+        3,
+        0,
+        0
+      ],
+      [
+        1,
+        2,
+        0
+      ],
+      [
+        2,
+        0,
+        0
+      ],
+      [
+        4,
+        -2,
+        0
+      ],
+      [
+        2,
+        0,
+        0
+      ]
+    ],
+    "coeff_B": [
+      [
+        3,
+        0,
+        0
+      ],
+      [
+        1,
+        2,
+        0
+      ],
+      [
+        4,
+        -2,
+        0
+      ],
+      [
+        2,
+        0,
+        0
+      ],
+      [
+        2,
+        0,
+        0
+      ]
+    ]
+  }
+}

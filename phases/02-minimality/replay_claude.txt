@@ -1,0 +1,6 @@
+tetraedro (4 vértices)       aristas  6  asignaciones válidas    64  firmas    54  firmas ambiguas 0
+bipirámide triangular (5)    aristas  9  asignaciones válidas   512  firmas   370  firmas ambiguas 0
+octaedro (6)                 aristas 12  asignaciones válidas  4096  firmas  2757  firmas ambiguas 72
+t = 1.001: Δ = 7.690317e-07, aproximación 4/(3√3)(t−1)² = 7.698004e-07
+t = 1.01: Δ = 7.622142e-05, aproximación 4/(3√3)(t−1)² = 7.698004e-05
+t = 1.1: Δ = 7.028524e-03, aproximación 4/(3√3)(t−1)² = 7.698004e-03

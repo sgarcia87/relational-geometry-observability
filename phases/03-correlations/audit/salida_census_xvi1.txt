@@ -1,0 +1,39 @@
+(1) Triangulaciones simpliciales de S² por fuerza bruta, hasta isomorfismo:
+  n=4: 1 clase(s); grados [[3, 3, 3, 3]]
+  n=5: 1 clase(s); grados [[3, 3, 4, 4, 4]]
+  n=6: 2 clase(s); grados [[3, 3, 4, 4, 5, 5], [4, 4, 4, 4, 4, 4]]
+  las dos de n=6 coinciden con el octaedro y la bipirámide subdividida de GPT
+
+(2) t = √2 exacto (a = π/4; defecto = Xπ/12 + Y·b):
+                    firmas  amb.multiconj  amb.etiq  (solo reetiq.)  (geom. distintas, mismo multiconj.)  |Aut|  err.ángulo
+  tetraedro             54              0         0               0                                    0     24  8.9e-16
+  bipirámide           370              0        92              92                                    0     12  1.3e-15
+  bip. subdividida    3328            266       605             335                                    4      4  1.8e-15
+  octaedro            2757             72       792             720                                    0     48  1.3e-15
+
+(3) t genérico en cada intervalo entre rupturas 5/4, 4/3, 3/2, 5/3 (defecto = Xπ/3 + Y·a + Z·b, coeficientes):
+  t = 1.200236
+    tetraedro         firmas    54  amb.multiconj    0  amb.etiq    0  (solo reetiq.   0, geom. distintas mismo multiconj.   0)  separación mínima —  err 1.3e-15
+    bipirámide        firmas   370  amb.multiconj    0  amb.etiq   92  (solo reetiq.  92, geom. distintas mismo multiconj.   0)  separación mínima —  err 1.8e-15
+    bip. subdividida  firmas  3328  amb.multiconj  270  amb.etiq  605  (solo reetiq. 335, geom. distintas mismo multiconj.   0)  separación mínima 1.36e-01  err 2.7e-15
+    octaedro          firmas  2757  amb.multiconj   72  amb.etiq  792  (solo reetiq. 720, geom. distintas mismo multiconj.   0)  separación mínima 2.61e-02  err 1.8e-15
+  t = 1.300732
+    tetraedro         firmas    54  amb.multiconj    0  amb.etiq    0  (solo reetiq.   0, geom. distintas mismo multiconj.   0)  separación mínima —  err 8.9e-16
+    bipirámide        firmas   370  amb.multiconj    0  amb.etiq   92  (solo reetiq.  92, geom. distintas mismo multiconj.   0)  separación mínima —  err 1.1e-15
+    bip. subdividida  firmas  3328  amb.multiconj  270  amb.etiq  605  (solo reetiq. 335, geom. distintas mismo multiconj.   0)  separación mínima 1.47e-01  err 1.8e-15
+    octaedro          firmas  2757  amb.multiconj   72  amb.etiq  792  (solo reetiq. 720, geom. distintas mismo multiconj.   0)  separación mínima 5.54e-02  err 1.1e-15
+  t = 1.420646
+    tetraedro         firmas    54  amb.multiconj    0  amb.etiq    0  (solo reetiq.   0, geom. distintas mismo multiconj.   0)  separación mínima —  err 1.3e-15
+    bipirámide        firmas   370  amb.multiconj    0  amb.etiq   92  (solo reetiq.  92, geom. distintas mismo multiconj.   0)  separación mínima —  err 1.8e-15
+    bip. subdividida  firmas  3328  amb.multiconj  270  amb.etiq  605  (solo reetiq. 335, geom. distintas mismo multiconj.   0)  separación mínima 1.82e-02  err 2.2e-15
+    octaedro          firmas  2757  amb.multiconj   72  amb.etiq  792  (solo reetiq. 720, geom. distintas mismo multiconj.   0)  separación mínima 1.02e-01  err 1.8e-15
+  t = 1.600317
+    tetraedro         firmas    54  amb.multiconj    0  amb.etiq    0  (solo reetiq.   0, geom. distintas mismo multiconj.   0)  separación mínima —  err 8.9e-16
+    bipirámide        firmas   370  amb.multiconj    0  amb.etiq   92  (solo reetiq.  92, geom. distintas mismo multiconj.   0)  separación mínima —  err 1.8e-15
+    bip. subdividida  firmas  3328  amb.multiconj  270  amb.etiq  605  (solo reetiq. 335, geom. distintas mismo multiconj.   0)  separación mínima 1.54e-02  err 2.7e-15
+    octaedro          firmas  2757  amb.multiconj   72  amb.etiq  792  (solo reetiq. 720, geom. distintas mismo multiconj.   0)  separación mínima 1.98e-01  err 1.8e-15
+  t = 1.800606
+    tetraedro         firmas    54  amb.multiconj    0  amb.etiq    0  (solo reetiq.   0, geom. distintas mismo multiconj.   0)  separación mínima —  err 1.8e-15
+    bipirámide        firmas   370  amb.multiconj    0  amb.etiq   92  (solo reetiq.  92, geom. distintas mismo multiconj.   0)  separación mínima —  err 2.2e-15
+    bip. subdividida  firmas  3328  amb.multiconj  270  amb.etiq  605  (solo reetiq. 335, geom. distintas mismo multiconj.   0)  separación mínima 1.30e-01  err 2.2e-15
+    octaedro          firmas  2757  amb.multiconj   72  amb.etiq  792  (solo reetiq. 720, geom. distintas mismo multiconj.   0)  separación mínima 3.55e-01  err 2.2e-15

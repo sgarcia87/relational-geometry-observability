@@ -1,0 +1,189 @@
+{
+  "checks": 6313,
+  "cycles": [
+    {
+      "approx": 0.0078125,
+      "delta_F_derivative": "1/128",
+      "delta_m_s": "3/128",
+      "first_derivative": 0,
+      "n": 6,
+      "s": 3
+    },
+    {
+      "approx": -1.9073486328125e-05,
+      "delta_F_derivative": "-5/262144",
+      "delta_m_s": "5/262144",
+      "first_derivative": 1,
+      "n": 10,
+      "s": 5
+    },
+    {
+      "approx": 3.052455516618084e-08,
+      "delta_F_derivative": "35/1146617856",
+      "delta_m_s": "7/1146617856",
+      "first_derivative": 2,
+      "n": 14,
+      "s": 7
+    },
+    {
+      "approx": -3.581135388230905e-11,
+      "delta_F_derivative": "-315/8796093022208",
+      "delta_m_s": "9/8796093022208",
+      "first_derivative": 3,
+      "n": 18,
+      "s": 9
+    },
+    {
+      "approx": 3.3044815063476565e-14,
+      "delta_F_derivative": "693/20971520000000000",
+      "delta_m_s": "11/104857600000000000",
+      "first_derivative": 4,
+      "n": 22,
+      "s": 11
+    },
+    {
+      "approx": -2.509403484450274e-17,
+      "delta_F_derivative": "-5005/199449790797450313728",
+      "delta_m_s": "13/1795048117177052823552",
+      "first_derivative": 5,
+      "n": 26,
+      "s": 13
+    },
+    {
+      "approx": 1.617995973652486e-20,
+      "delta_F_derivative": "96525/5965713238587556958830592",
+      "delta_m_s": "15/41759992670112898711814144",
+      "first_derivative": 6,
+      "n": 30,
+      "s": 15
+    }
+  ],
+  "feasibility": {
+    "det": "1269/500000",
+    "initial_C": [
+      [
+        "1",
+        "97/100",
+        "91/100"
+      ],
+      [
+        "97/100",
+        "1",
+        "97/100"
+      ],
+      [
+        "91/100",
+        "97/100",
+        "1"
+      ]
+    ],
+    "limit_squared_distances": [
+      "1/2",
+      "1/2",
+      "2"
+    ]
+  },
+  "noise": [
+    {
+      "M": 15,
+      "dimension_eff": 3.0001234291610244,
+      "eps": 1e-06,
+      "first_order": 1.7142857142857138e-06,
+      "max_tangent_eigenvalue": -0.03888903171328704,
+      "r": 3,
+      "small_mode": 1.7142454145280482e-06
+    },
+    {
+      "M": 15,
+      "dimension_eff": 3.001234344820197,
+      "eps": 1e-05,
+      "first_order": 1.714285714285714e-05,
+      "max_tangent_eigenvalue": -0.038890314187349596,
+      "r": 3,
+      "small_mode": 1.7138830268844674e-05
+    },
+    {
+      "M": 15,
+      "dimension_eff": 3.0123489131248773,
+      "eps": 0.0001,
+      "first_order": 0.0001714285714285714,
+      "max_tangent_eigenvalue": -0.03890284879315984,
+      "r": 3,
+      "small_mode": 0.00017102895986475164
+    },
+    {
+      "M": 15,
+      "dimension_eff": 4.000117335953843,
+      "eps": 1e-06,
+      "first_order": 1.3333333333333332e-06,
+      "max_tangent_eigenvalue": -0.012498250024749894,
+      "r": 4,
+      "small_mode": 1.3333373335854846e-06
+    },
+    {
+      "M": 15,
+      "dimension_eff": 4.001173595445718,
+      "eps": 1e-05,
+      "first_order": 1.3333333333333335e-05,
+      "max_tangent_eigenvalue": -0.012482502474849154,
+      "r": 4,
+      "small_mode": 1.3333733585517516e-05
+    },
+    {
+      "M": 15,
+      "dimension_eff": 4.011759605877378,
+      "eps": 0.0001,
+      "first_order": 0.00013333333333333334,
+      "max_tangent_eigenvalue": -0.0123252473497443,
+      "r": 4,
+      "small_mode": 0.00013337358584332497
+    }
+  ],
+  "simulations": [
+    {
+      "changed": 0,
+      "coarse_counts": {
+        "3": 120,
+        "4": 24
+      },
+      "fine_counts": {
+        "3": 120,
+        "4": 24
+      },
+      "max_final_deff_error": 8.881784197001252e-16,
+      "max_final_spectrum_difference": 9.992007221626409e-15,
+      "max_sampled_F_increase": 3.469446951953614e-17,
+      "n": 8
+    },
+    {
+      "changed": 0,
+      "coarse_counts": {
+        "3": 136,
+        "4": 8
+      },
+      "fine_counts": {
+        "3": 136,
+        "4": 8
+      },
+      "max_final_deff_error": 0.0,
+      "max_final_spectrum_difference": 7.549516567451064e-15,
+      "max_sampled_F_increase": 3.469446951953614e-17,
+      "n": 16
+    },
+    {
+      "changed": 0,
+      "coarse_counts": {
+        "3": 141,
+        "4": 3
+      },
+      "fine_counts": {
+        "3": 141,
+        "4": 3
+      },
+      "max_final_deff_error": 0.0,
+      "max_final_spectrum_difference": 7.494005416219807e-15,
+      "max_sampled_F_increase": 3.469446951953614e-17,
+      "n": 32
+    }
+  ]
+}

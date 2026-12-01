@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please cite this working snapshot when referring to its results."
+title: "Relational geometry and observability: metric ambiguity and spectral dimension selection"
+authors:
+  - family-names: Garcia Mecinas
+    given-names: Sergi
+version: "0.1-draft"
+date-released: 2026-12-01
+type: software

@@ -1,0 +1,40 @@
+1. Circulante (1,a,b,a): fórmula de los tríos, autovalores y malla 20×20
+   tríos PSD pero conjunto no PSD: 42 de 380 (GPT: 42 de 380); PSD(C) = PSD(B) en toda la malla
+   a=4/5, b=1/2: det trío = 11/100; autovalor mínimo de C = -1/10
+
+2. Proposición dim = n − b(G) − 1 en todos los grafos cúbicos etiquetados (rango exacto en Q)
+   n=6: 70 grafos; (componentes, b, dimensión): (1, 0, 5): 60, (1, 1, 4): 10
+   n=8: 19355 grafos; (componentes, b, dimensión): (1, 0, 7): 18480, (1, 1, 6): 840, (2, 0, 7): 35
+
+   Testigos K3,3 y prisma: polinomio característico exacto de B
+   K3,3: multiplicidades {'9/8': 4, '0': 5}; D_eff = 4; media fuera de diagonal = 7/16
+   prisma: multiplicidades {'9/8': 2, '3/2': 1, '3/8': 2, '0': 4}; D_eff = 4; media fuera de diagonal = 7/16
+
+3. Realización clásica Y_e = R/2 + sqrt(3/8)(Z_u + Z_v): enumeración de los 128 resultados
+   K3,3: covarianza exacta = C: True
+   prisma: covarianza exacta = C: True
+   K3,3: Cov(W, Y_e) = 0 para las 9 aristas: True  (W = suma alternada de la bipartición)
+   K3,3: Cov(W², Y_eY_f) = c²·(-2) = -3/4 para aristas con extremo común (latentes de Rademacher)
+   prisma: rango de la incidencia = 6 = n ⇒ ningún modo latente invisible
+
+4. Decks de orden q de C_2s y C_s ⊔ C_s (tipo de subgrafo inducido = multiconjunto de componentes)
+   s=3: primer q con decks distintos = 3; dimensiones 4 y 5
+   s=5: primer q con decks distintos = 5; dimensiones 8 y 9
+   s=7: primer q con decks distintos = 7; dimensiones 12 y 13
+   s=9: primer q con decks distintos = 9; dimensiones 16 y 17
+
+5. Generador de mezcla aplicado exactamente a los testigos
+   K3,3: L(C) = ρ − C fuera de la diagonal y 0 en ella: True  (ρ = 7/16)
+   prisma: L(C) = ρ − C fuera de la diagonal y 0 en ella: True  (ρ = 7/16)
+
+6. Controles de dimensión 2 y 3 (coma flotante)
+   eneágono: media 0.437500000000000 (7/16 = 0.4375), dimensión 2, correlación mínima 0.0302 > 0
+   tres ternas: media 0.437500000000000 (7/16 = 0.4375), dimensión 3, correlación mínima 0.0226 > 0
+
+7. Muestreo finito (N muestras de la realización de Rademacher, correlación muestral estandarizada)
+   K3,3 N=   200: 4 autovalores grandes, siguiente 4.73e-04, ceros exactos (<1e-10): 4
+   K3,3 N=  2000: 4 autovalores grandes, siguiente 1.12e-05, ceros exactos (<1e-10): 4
+   K3,3 N= 20000: 4 autovalores grandes, siguiente 8.88e-06, ceros exactos (<1e-10): 4
+   prisma N=   200: 5 autovalores grandes, siguiente 7.93e-04, ceros exactos (<1e-10): 3
+   prisma N=  2000: 5 autovalores grandes, siguiente 2.03e-05, ceros exactos (<1e-10): 3
+   prisma N= 20000: 5 autovalores grandes, siguiente 3.27e-06, ceros exactos (<1e-10): 3

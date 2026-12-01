@@ -1,0 +1,2 @@
+cubo Q3 D_eff = 27/5  fórmula (m-3)^2/(2m-9) = 27/5  rango = 6  media = 17/44 (m+5)/(4(m-1)) = 17/44
+Wagner D_eff = 27/5  fórmula (m-3)^2/(2m-9) = 27/5  rango = 7  media = 17/44 (m+5)/(4(m-1)) = 17/44

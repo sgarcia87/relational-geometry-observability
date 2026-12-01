@@ -1,0 +1,825 @@
+{
+  "checks": {
+    "circle_same_mean_positive": 1,
+    "classical_covariance": 2,
+    "cross_terms_exactly_zero": 2,
+    "cubic_degree": 19425,
+    "cubic_no_duplicates": 19425,
+    "cycle_witness_rank": 4,
+    "deck_counts": 24,
+    "deck_threshold": 24,
+    "distinguishing_cycle": 4,
+    "exact_centered_spectrum": 18,
+    "incidence_affine_rank_exact": 19425,
+    "mixing_effective_rank": 10,
+    "negative_centered_eigenvalue": 1,
+    "one_variable_laws": 2,
+    "pair_joint_law": 72,
+    "permutation_generator": 162,
+    "row_histogram": 19425,
+    "same_classical_joint_laws_by_type": 1,
+    "three_dimensional_centered": 1,
+    "three_dimensional_same_mean_positive": 1,
+    "triangle_inequality": 42,
+    "triple_determinant": 1,
+    "witness_mean": 2,
+    "witness_rank": 2
+  },
+  "circle": {
+    "circle_dimension": 2,
+    "circle_mean_numeric": 0.4375000000000001,
+    "circle_min_correlation": 0.030153689607045772,
+    "equicorrelation_dimension": 8,
+    "mean": 0.4375,
+    "n": 9,
+    "three_dimensional_dimension": 3,
+    "three_dimensional_mean_numeric": 0.4375000000000001,
+    "three_dimensional_min_correlation": 0.022615267205284395
+  },
+  "cubic_census": [
+    {
+      "assignments": 70,
+      "classes_of_counts": [
+        {
+          "bipartite_components": 0,
+          "components": 1,
+          "dimension": 5,
+          "labelled_graphs": 60,
+          "participation_ratio": "4"
+        },
+        {
+          "bipartite_components": 1,
+          "components": 1,
+          "dimension": 4,
+          "labelled_graphs": 10,
+          "participation_ratio": "4"
+        }
+      ],
+      "n": 6
+    },
+    {
+      "assignments": 19355,
+      "classes_of_counts": [
+        {
+          "bipartite_components": 0,
+          "components": 1,
+          "dimension": 7,
+          "labelled_graphs": 18480,
+          "participation_ratio": "27/5"
+        },
+        {
+          "bipartite_components": 1,
+          "components": 1,
+          "dimension": 6,
+          "labelled_graphs": 840,
+          "participation_ratio": "27/5"
+        },
+        {
+          "bipartite_components": 0,
+          "components": 2,
+          "dimension": 7,
+          "labelled_graphs": 35,
+          "participation_ratio": "27/5"
+        }
+      ],
+      "n": 8
+    }
+  ],
+  "deck_homometry": {
+    "families": [
+      {
+        "comparisons": [
+          {
+            "equal": true,
+            "k": 1,
+            "subsets_each": 6,
+            "types_A": 1,
+            "types_B": 1
+          },
+          {
+            "equal": true,
+            "k": 2,
+            "subsets_each": 15,
+            "types_A": 2,
+            "types_B": 2
+          },
+          {
+            "equal": false,
+            "k": 3,
+            "subsets_each": 20,
+            "types_A": 3,
+            "types_B": 2
+          }
+        ],
+        "cycle_lengths_A": [
+          6
+        ],
+        "cycle_lengths_B": [
+          3,
+          3
+        ],
+        "dimensions": [
+          4,
+          5
+        ],
+        "first_differing_deck": 3,
+        "observed_elements": 6
+      },
+      {
+        "comparisons": [
+          {
+            "equal": true,
+            "k": 1,
+            "subsets_each": 10,
+            "types_A": 1,
+            "types_B": 1
+          },
+          {
+            "equal": true,
+            "k": 2,
+            "subsets_each": 45,
+            "types_A": 2,
+            "types_B": 2
+          },
+          {
+            "equal": true,
+            "k": 3,
+            "subsets_each": 120,
+            "types_A": 3,
+            "types_B": 3
+          },
+          {
+            "equal": true,
+            "k": 4,
+            "subsets_each": 210,
+            "types_A": 5,
+            "types_B": 5
+          },
+          {
+            "equal": false,
+            "k": 5,
+            "subsets_each": 252,
+            "types_A": 7,
+            "types_B": 6
+          }
+        ],
+        "cycle_lengths_A": [
+          10
+        ],
+        "cycle_lengths_B": [
+          5,
+          5
+        ],
+        "dimensions": [
+          8,
+          9
+        ],
+        "first_differing_deck": 5,
+        "observed_elements": 10
+      },
+      {
+        "comparisons": [
+          {
+            "equal": true,
+            "k": 1,
+            "subsets_each": 14,
+            "types_A": 1,
+            "types_B": 1
+          },
+          {
+            "equal": true,
+            "k": 2,
+            "subsets_each": 91,
+            "types_A": 2,
+            "types_B": 2
+          },
+          {
+            "equal": true,
+            "k": 3,
+            "subsets_each": 364,
+            "types_A": 3,
+            "types_B": 3
+          },
+          {
+            "equal": true,
+            "k": 4,
+            "subsets_each": 1001,
+            "types_A": 5,
+            "types_B": 5
+          },
+          {
+            "equal": true,
+            "k": 5,
+            "subsets_each": 2002,
+            "types_A": 7,
+            "types_B": 7
+          },
+          {
+            "equal": true,
+            "k": 6,
+            "subsets_each": 3003,
+            "types_A": 11,
+            "types_B": 11
+          },
+          {
+            "equal": false,
+            "k": 7,
+            "subsets_each": 3432,
+            "types_A": 15,
+            "types_B": 14
+          }
+        ],
+        "cycle_lengths_A": [
+          14
+        ],
+        "cycle_lengths_B": [
+          7,
+          7
+        ],
+        "dimensions": [
+          12,
+          13
+        ],
+        "first_differing_deck": 7,
+        "observed_elements": 14
+      },
+      {
+        "comparisons": [
+          {
+            "equal": true,
+            "k": 1,
+            "subsets_each": 18,
+            "types_A": 1,
+            "types_B": 1
+          },
+          {
+            "equal": true,
+            "k": 2,
+            "subsets_each": 153,
+            "types_A": 2,
+            "types_B": 2
+          },
+          {
+            "equal": true,
+            "k": 3,
+            "subsets_each": 816,
+            "types_A": 3,
+            "types_B": 3
+          },
+          {
+            "equal": true,
+            "k": 4,
+            "subsets_each": 3060,
+            "types_A": 5,
+            "types_B": 5
+          },
+          {
+            "equal": true,
+            "k": 5,
+            "subsets_each": 8568,
+            "types_A": 7,
+            "types_B": 7
+          },
+          {
+            "equal": true,
+            "k": 6,
+            "subsets_each": 18564,
+            "types_A": 11,
+            "types_B": 11
+          },
+          {
+            "equal": true,
+            "k": 7,
+            "subsets_each": 31824,
+            "types_A": 15,
+            "types_B": 15
+          },
+          {
+            "equal": true,
+            "k": 8,
+            "subsets_each": 43758,
+            "types_A": 22,
+            "types_B": 22
+          },
+          {
+            "equal": false,
+            "k": 9,
+            "subsets_each": 48620,
+            "types_A": 30,
+            "types_B": 29
+          }
+        ],
+        "cycle_lengths_A": [
+          18
+        ],
+        "cycle_lengths_B": [
+          9,
+          9
+        ],
+        "dimensions": [
+          16,
+          17
+        ],
+        "first_differing_deck": 9,
+        "observed_elements": 18
+      }
+    ],
+    "subsets_examined": 331932
+  },
+  "local": {
+    "B_negative_eigenvalue": "-1/10",
+    "C": [
+      [
+        "1",
+        "4/5",
+        "1/2",
+        "4/5"
+      ],
+      [
+        "4/5",
+        "1",
+        "4/5",
+        "1/2"
+      ],
+      [
+        "1/2",
+        "4/5",
+        "1",
+        "4/5"
+      ],
+      [
+        "4/5",
+        "1/2",
+        "4/5",
+        "1"
+      ]
+    ],
+    "C_eigenvalues": [
+      "31/10",
+      "1/2",
+      "1/2",
+      "-1/10"
+    ],
+    "grid_size": 380,
+    "rational_grid_locally_PSD_globally_invalid": 42,
+    "triple_determinant": "11/100"
+  },
+  "total_checks": 78076,
+  "witnesses": {
+    "K33": {
+      "C_times_8": [
+        [
+          8,
+          5,
+          5,
+          5,
+          2,
+          2,
+          5,
+          2,
+          2
+        ],
+        [
+          5,
+          8,
+          5,
+          2,
+          5,
+          2,
+          2,
+          5,
+          2
+        ],
+        [
+          5,
+          5,
+          8,
+          2,
+          2,
+          5,
+          2,
+          2,
+          5
+        ],
+        [
+          5,
+          2,
+          2,
+          8,
+          5,
+          5,
+          5,
+          2,
+          2
+        ],
+        [
+          2,
+          5,
+          2,
+          5,
+          8,
+          5,
+          2,
+          5,
+          2
+        ],
+        [
+          2,
+          2,
+          5,
+          5,
+          5,
+          8,
+          2,
+          2,
+          5
+        ],
+        [
+          5,
+          2,
+          2,
+          5,
+          2,
+          2,
+          8,
+          5,
+          5
+        ],
+        [
+          2,
+          5,
+          2,
+          2,
+          5,
+          2,
+          5,
+          8,
+          5
+        ],
+        [
+          2,
+          2,
+          5,
+          2,
+          2,
+          5,
+          5,
+          5,
+          8
+        ]
+      ],
+      "dimension": 4,
+      "edges": [
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          5
+        ]
+      ],
+      "effective_dimension": "4",
+      "mean": "7/16",
+      "mixing": [
+        {
+          "dimension": 4,
+          "effective_dimension": 4.0,
+          "eigenvalues": [
+            "9/8",
+            "9/8",
+            "9/8",
+            "9/8",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "eta": "0"
+        },
+        {
+          "dimension": 8,
+          "effective_dimension": 4.0401999898995005,
+          "eigenvalues": [
+            "1791/1600",
+            "1791/1600",
+            "1791/1600",
+            "1791/1600",
+            "9/1600",
+            "9/1600",
+            "9/1600",
+            "9/1600"
+          ],
+          "eta": "1/100"
+        },
+        {
+          "dimension": 8,
+          "effective_dimension": 4.419889502762431,
+          "eigenvalues": [
+            "171/160",
+            "171/160",
+            "171/160",
+            "171/160",
+            "9/160",
+            "9/160",
+            "9/160",
+            "9/160"
+          ],
+          "eta": "1/10"
+        },
+        {
+          "dimension": 8,
+          "effective_dimension": 6.4,
+          "eigenvalues": [
+            "27/32",
+            "27/32",
+            "27/32",
+            "27/32",
+            "9/32",
+            "9/32",
+            "9/32",
+            "9/32"
+          ],
+          "eta": "1/2"
+        },
+        {
+          "dimension": 8,
+          "effective_dimension": 8.0,
+          "eigenvalues": [
+            "9/16",
+            "9/16",
+            "9/16",
+            "9/16",
+            "9/16",
+            "9/16",
+            "9/16",
+            "9/16"
+          ],
+          "eta": "1"
+        }
+      ],
+      "positive_centered_eigenvalues": [
+        "9/8",
+        "9/8",
+        "9/8",
+        "9/8"
+      ]
+    },
+    "prism": {
+      "C_times_8": [
+        [
+          8,
+          5,
+          5,
+          2,
+          2,
+          2,
+          5,
+          5,
+          2
+        ],
+        [
+          5,
+          8,
+          5,
+          2,
+          2,
+          2,
+          5,
+          2,
+          5
+        ],
+        [
+          5,
+          5,
+          8,
+          2,
+          2,
+          2,
+          2,
+          5,
+          5
+        ],
+        [
+          2,
+          2,
+          2,
+          8,
+          5,
+          5,
+          5,
+          5,
+          2
+        ],
+        [
+          2,
+          2,
+          2,
+          5,
+          8,
+          5,
+          5,
+          2,
+          5
+        ],
+        [
+          2,
+          2,
+          2,
+          5,
+          5,
+          8,
+          2,
+          5,
+          5
+        ],
+        [
+          5,
+          5,
+          2,
+          5,
+          5,
+          2,
+          8,
+          2,
+          2
+        ],
+        [
+          5,
+          2,
+          5,
+          5,
+          2,
+          5,
+          2,
+          8,
+          2
+        ],
+        [
+          2,
+          5,
+          5,
+          2,
+          5,
+          5,
+          2,
+          2,
+          8
+        ]
+      ],
+      "dimension": 5,
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          5
+        ]
+      ],
+      "effective_dimension": "4",
+      "mean": "7/16",
+      "mixing": [
+        {
+          "dimension": 5,
+          "effective_dimension": 4.0,
+          "eigenvalues": [
+            "3/2",
+            "9/8",
+            "9/8",
+            "3/8",
+            "3/8",
+            "0",
+            "0",
+            "0"
+          ],
+          "eta": "0"
+        },
+        {
+          "dimension": 8,
+          "effective_dimension": 4.0401999898995005,
+          "eigenvalues": [
+            "477/320",
+            "1791/1600",
+            "1791/1600",
+            "603/1600",
+            "603/1600",
+            "9/1600",
+            "9/1600",
+            "9/1600"
+          ],
+          "eta": "1/100"
+        },
+        {
+          "dimension": 8,
+          "effective_dimension": 4.419889502762431,
+          "eigenvalues": [
+            "45/32",
+            "171/160",
+            "171/160",
+            "63/160",
+            "63/160",
+            "9/160",
+            "9/160",
+            "9/160"
+          ],
+          "eta": "1/10"
+        },
+        {
+          "dimension": 8,
+          "effective_dimension": 6.4,
+          "eigenvalues": [
+            "33/32",
+            "27/32",
+            "27/32",
+            "15/32",
+            "15/32",
+            "9/32",
+            "9/32",
+            "9/32"
+          ],
+          "eta": "1/2"
+        },
+        {
+          "dimension": 8,
+          "effective_dimension": 8.0,
+          "eigenvalues": [
+            "9/16",
+            "9/16",
+            "9/16",
+            "9/16",
+            "9/16",
+            "9/16",
+            "9/16",
+            "9/16"
+          ],
+          "eta": "1"
+        }
+      ],
+      "positive_centered_eigenvalues": [
+        "3/2",
+        "9/8",
+        "9/8",
+        "3/8",
+        "3/8"
+      ]
+    }
+  }
+}
