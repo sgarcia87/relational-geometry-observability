@@ -1,6 +1,6 @@
-# Reproduction — v0.2
+# Reproduction — v0.3
 
-Install dependencies: `python -m pip install -r requirements.txt`. Run `python verify.py` for snapshot and archive manifest checks; run `OPENBLAS_NUM_THREADS=1 python verify.py --replay` for isolated main-script replay across all nine directories. Cross-platform floating point comparisons may differ; inspect numeric tolerances and exact counts rather than assuming byte identity on other systems. Audit scripts are archived and extracted for consultation; the root replay does not rerun them. Some require input scripts or original local paths: see their LEEME files. Original ZIPs are the authoritative historical snapshots.
+Install dependencies: `python -m pip install -r requirements.txt`. Run `python verify.py` for snapshot and archive manifest checks; run `OPENBLAS_NUM_THREADS=1 python verify.py --replay` for isolated main-script replay across all ten directories. Cross-platform floating point comparisons may differ; inspect numeric tolerances and exact counts rather than assuming byte identity on other systems. Audit scripts are archived and extracted for consultation; the root replay does not rerun them. Some require input scripts or original local paths: see their LEEME files. Original ZIPs are the authoritative historical snapshots.
 
 | Directory | Original entry point |
 |---|---|
@@ -15,3 +15,6 @@ Install dependencies: `python -m pip install -r requirements.txt`. Run `python v
 | phases/09-spin-lifts | python -I verify.py |
 
 See [AUDIT_STATUS.md](AUDIT_STATUS.md). Assertions are not counts of independent experiments.
+
+- `phases/10-observers`: `python -I verify.py` (g++ C++17). Audit: see [consolidation](phases/10-observers/CONSOLIDATION.md).
+- `papers/ihara-entropy`: `python -I verify.py` with NetworkX and SymPy; compare `run.log`. `pdflatex note.tex` twice for the PDF. This is separate from the main replay.

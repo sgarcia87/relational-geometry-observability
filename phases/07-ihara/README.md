@@ -87,3 +87,6 @@ Requires Python 3 and numpy. All Taylor computations use Python integer/Fraction
 - D. Malioutov, J. Johnson and A. Willsky, *Walk-Sums and Belief Propagation in Gaussian Graphical Models*, JMLR 7 (2006). https://www.jmlr.org/beta/papers/v7/malioutov06a.html
 
 The specific coefficient and signed-zeta counterexample were not located in this directed search; no exhaustive novelty claim. Signed zeta aggregates primitive walks, not a list of labelled cycles. This is not a result about integer primes, physical spacetime, or a mechanism selecting 3D. Ramanujan/Riemann graph equivalence does not imply a universal entropy ordering. The original signed-cycle feasibility limit and earlier graph dimensions are separate results. No repositories modified. Suggested external audit: prove the coefficient independently, verify polynomial by the signed Bass determinant, inspect the ring expansion, and search for existing signed maxdet/zeta examples before claiming priority.
+
+## Later exact classification
+The [exact minimality audit](audits/exact-minimality/LEEME.md) and [standalone note v0.2](../../papers/ihara-entropy/note.pdf) establish the finite classification for the observer (edge count, signed univariate zeta). Priority and human review remain open.

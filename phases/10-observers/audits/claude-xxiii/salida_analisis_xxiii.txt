@@ -1,0 +1,9 @@
+rango(T) = 72
+r(E) = 13
+r(E∖{e}) para las 108 aristas: [13]  → cada arista es imprescindible: False
+coberturas de tamaño 7: 312; ¿alguna menor? False
+|Aut(grafo de Peres)| = 1152
+órbitas de las coberturas mínimas: [([0, 1, 2, 4, 7, 12, 20], 288), ([0, 1, 2, 10, 12, 20, 22], 24)]
+   representante [0, 1, 2, 4, 7, 12, 20]: aristas internas 3, grados internos [0, 0, 0, 1, 1, 2, 2]
+   representante [0, 1, 2, 10, 12, 20, 22]: aristas internas 3, grados internos [0, 1, 1, 1, 1, 1, 1]
+subconjuntos minimales de aristas que conservan los 13 bits (20 eliminaciones voraces): tamaños [31, 32, 32, 32, 33, 33, 33, 34, 34, 34, 34, 34, 34, 35, 35, 35, 35, 36, 36, 36]

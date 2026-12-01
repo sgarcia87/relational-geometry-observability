@@ -1,0 +1,10 @@
+rango(T) = 72
+1: 0:24   (cubren todas las aristas: 0)
+2: 0:108 1:72 2:96   (cubren todas las aristas: 0)
+3: 0:96 1:360 2:288 3:576 4:704   (cubren todas las aristas: 0)
+4: 0:24 1:594 3:720 4:3360 5:3360 6:2232 7:336   (cubren todas las aristas: 0)
+5: 1:504 4:1824 5:7536 6:13896 7:12240 8:5544 9:864 10:96   (cubren todas las aristas: 0)
+6: 1:252 4:304 5:3168 6:14112 7:36984 8:46032 9:24912 10:7968 11:720 12:144   (cubren todas las aristas: 0)
+7: 1:72 5:720 6:5328 7:25104 8:89184 9:120384 10:76920 11:24552 12:3528 13:312   (cubren todas las aristas: 312)
+coaliciones: 536154; con r=13: 312, de ellas cubren todas las aristas: 312; cubren todo pero r<13: 0
+primer testigo de tamaño 7 (orden lexicográfico): 0 1 2 4 7 12 20

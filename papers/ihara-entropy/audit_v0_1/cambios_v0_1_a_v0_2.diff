@@ -1,0 +1,81 @@
+--- ../pkg/note.tex	2026-12-01 22:23:28.000000000 +0100
++++ note_v0_2_sugerida.tex	2026-12-01 23:33:46.048441173 +0100
+@@ -8,7 +8,7 @@
+ \newcommand{\sgn}{\sigma}
+ \title{Cycle-overlap corrections to signed Ihara zeta bounds for Gaussian maximum-determinant completions}
+ \author{Sergi Garcia Mecinas\thanks{AI-assisted working draft. Derivations and computation developed with ChatGPT and independently checked with Claude. Author review, novelty assessment and human peer review remain pending.}}
+-\date{1 December 2026 --- Working draft v0.1}
++\date{1 December 2026 --- Working draft v0.2 (suggested revision)}
+ \begin{document}
+ \maketitle
+ \begin{abstract}
+@@ -23,11 +23,11 @@
+ \]
+ The feasible set is nonempty for sufficiently small $|\rho|$, since $I+\rho A_\sigma$ is then positive definite. The maximum exists by compactness of the closed correlation completion set and the divergence of $\log\det$ at singular matrices. It is unique by strict concavity. Its value differs from twice the maximum Gaussian differential entropy only by the additive constant $n\log(2\pi e)$. Maximum determinant completion and sparse inverse characterizations are classical \cite{dempster,grone}.
+ 
+-Let $B_\sigma$ act on directed edges, with entry from $(i,j)$ to $(j,k)$ equal to $\sigma_{jk}$ if $k\ne i$, and zero otherwise. The signed reciprocal Ihara polynomial is $P_\sigma(u)=\det(I-uB_\sigma)$, with $\zeta_\sigma=1/P_\sigma$. The signed Bass identity gives
++Let $B_\sigma$ act on directed edges, with entry from $(i,j)$ to $(j,k)$ equal to $\sigma_{jk}$ if $k\ne i$, and zero otherwise. The signed reciprocal Ihara polynomial is $P_\sigma(u)=\det(I-uB_\sigma)$, with $\zeta_\sigma=1/P_\sigma$. The signed Bass identity \cite{bass,signed} gives
+ \[
+  P_\sigma(u)=(1-u^2)^{m-n}\det(I-uA_\sigma+u^2(D-I)).
+ \]
+-The ordinary zeta bound for the same unsigned covariance-completion problem is established by Csikv\'ari and Szegedy \cite{cs}; see their discussion of Ihara zeta in the first interval (section 7.2 of the current arXiv text). Their paper also gives an algorithm for series coefficients. Signed zeta functions and determinant representations are known \cite{signed}. The focus here is the explicit first overlap correction and the resulting insufficiency of the univariate signed zeta, not the underlying bound or the existence of zeta-equivalent graphs.
++The ordinary zeta bound for the same unsigned covariance-completion problem is established by Csikv\'ari and Szegedy \cite{cs}; see their discussion of Ihara zeta in the first interval (section 7.2 of the current arXiv text). Their paper also gives an algorithm for series coefficients. Signed zeta functions and determinant representations are known \cite{signed}. Graph zeta functions also appear in the Hessian of the Bethe free energy \cite{wf}. The focus here is the explicit first overlap correction and the resulting insufficiency of the univariate signed zeta, not the underlying bound or the existence of zeta-equivalent graphs.
+ 
+ \section{The first overlap correction}
+ Put $Z_\sigma(\rho)=m\log(1-\rho^2)+\log\zeta_\sigma(\rho)$. For a simple cycle $C$, put $h(C)=\prod_{e\in C}\sigma_e$. If $G$ has girth $g$, set $q_e=\sum_{C:\,|C|=g,\ e\in C}h(C)$, counting each unoriented simple cycle once.
+@@ -36,7 +36,7 @@
+ \begin{equation}\label{main}
+ F_\sigma(\rho)-Z_\sigma(\rho)=-\rho^{2g-2}\sum_{e\in E}q_e^2+O(\rho^{2g-1}).
+ \end{equation}
+-For a forest, $F_\sigma=Z_\sigma=m\log(1-\rho^2)$ for $|\rho|<1$. If all $q_e=0$, the error is $O(\rho^{2g})$.
++For a forest, $F_\sigma=Z_\sigma=m\log(1-\rho^2)$ for $|\rho|<1$. If all $q_e=0$, or if $G$ is bipartite, the error is $O(\rho^{2g})$.
+ \end{theorem}
+ \begin{proof}
+ Let $M=I+\rho A_\sigma$, and $\mathcal S$ be the space of symmetric matrices supported on the diagonal and the edges. With $\Pi$ the Frobenius orthogonal projection onto $\mathcal S$, the dual minimizes
+@@ -53,7 +53,7 @@
+ \[
+  W_k=A_\sigma W_{k-1}-(D-I)W_{k-2}.
+ \]
+-This recurrence follows by deleting walks with an immediate reversal of their initial edge; multiplying by the numerator of $K_B$ verifies the series. A non-backtracking return has length at least $g$. For adjacent endpoints, a non-backtracking walk of length $2$ through $g-2$ would create a shorter simple cycle. Walks of length $g-1$ between adjacent endpoints are precisely the shortest cycles with that edge deleted. Thus the residual $R=\Pi(M-K_B^{-1})$ has diagonal entries $O(\rho^g)$ and, for $ij=e\in E$,
++This recurrence follows by deleting walks with an immediate reversal of their initial edge; multiplying by the numerator of $K_B$ verifies the series. A non-backtracking return has length at least $g$. For adjacent endpoints $i,j$, a non-backtracking walk from $i$ to $j$ of length $k$ with $2\le k\le g-2$ would, together with the edge $ij$, contain a cycle shorter than $g$. Walks of length $g-1$ between adjacent endpoints are precisely the shortest cycles with that edge deleted. Thus the residual $R=\Pi(M-K_B^{-1})$ has diagonal entries $O(\rho^g)$ and, for $ij=e\in E$,
+ \[
+  R_{ij}=-\sigma_e q_e\rho^{g-1}+O(\rho^g).
+ \]
+@@ -68,7 +68,7 @@
+ \[
+  \sum_e q_e^2=g c_g+2\!\sum_{C<C',\,|C|=|C'|=g}\! h(C)h(C')|E(C)\cap E(C')|,
+ \]
+-where $c_g$ counts unoriented $g$-cycles. The signs permit cancellation. This is a local expansion in correlation magnitude, not a uniform estimate over graph families.
++where $c_g$ counts unoriented $g$-cycles. The signs permit cancellation. This is a local expansion in correlation magnitude, not a uniform estimate over graph families. In the bipartite case the improved error follows because switching one side of the bipartition maps $\rho$ to $-\rho$ and preserves both $F_\sigma$ and $Z_\sigma$. The trial precision $K_B$ is the edgewise tree (Markov) formula, exact on forests; the theorem thus identifies the leading cycle correction for the covariance-constrained problem.
+ 
+ \section{A same-graph counterexample}
+ On vertices $0,\ldots,5$, use the following common edge set and two signings:
+@@ -84,14 +84,14 @@
+ P_A(u)=P_B(u)={}&1+4u^4-8u^6+30u^8-56u^{10}+4u^{12}\\
+ &-120u^{14}+457u^{16}-456u^{18}+144u^{20}.
+ \end{align*}
+-This equality is certified both by integer non-backtracking traces and by direct polynomial determinants in the accompanying code. The underlying unsigned graph, and therefore its ordinary zeta, is also identical. The sums of squared triangle incidences are $16$ and $8$, respectively. Equation \eqref{main} gives
++This equality is certified both by integer non-backtracking traces and by direct polynomial determinants in the accompanying code. The underlying unsigned graph, and therefore its ordinary zeta, is also identical. The graph has girth $3$ and four triangles, $012$, $025$, $134$, $345$; each signing has two negative triangles. The edges $02$ and $34$ each lie in two triangles. In $\sigma_A$ the two triangles through each of these edges have equal holonomy, so $q_{02}=-2$ and $q_{34}=2$; in $\sigma_B$ they have opposite holonomy and $q_{02}=q_{34}=0$. The other eight edges have $|q_e|=1$. Hence the sums of squared triangle incidences are $16$ and $8$, respectively. Equation \eqref{main} gives
+ \[
+  F_A(\rho)-F_B(\rho)=-8\rho^4+O(\rho^5).
+ \]
+ Thus equal signed zeta and edge count do not determine the maximum determinant, even on a fixed graph. Switching vertex signs and relabeling preserve $F$; consequently the two signings are inequivalent. Exact series give the additional term $-40\rho^6$, with the order-five coefficient zero. Equality of both signed and ordinary zetas also fixes the counts of positive and negative primitive non-backtracking closed orbits by length: subtract the contributions of repeated orbits recursively from the traces. It does not fix the arrangement of those orbits.
+ 
+ \section{Minimality with the edge count fixed}
+-The edge count must be included in the observation: Ihara zeta is unchanged by attaching a leaf, whereas $F$ is not. The following lemma removes this trivial source of ambiguity.
++The edge count must be included in the observation: Ihara zeta is unchanged by attaching a leaf, whereas $F$ is not (for leaves and the zeta of the 2-core see \cite{cooper}). The following lemma removes this trivial source of ambiguity.
+ \begin{proposition}
+ If a signed graph $G'$ is obtained from $G$ by attaching one leaf with edge sign $s$, then
+ \[
+@@ -131,7 +131,9 @@
+ \bibitem{cs} P. Csikv\'ari and B. Szegedy, \emph{On Sidorenko's conjecture for determinants and Gaussian Markov random fields}, Random Structures \& Algorithms 62 (2023), 335--375. \href{https://doi.org/10.1002/rsa.21112}{doi:10.1002/rsa.21112}; arXiv:1801.08425.
+ \bibitem{dempster} A. P. Dempster, \emph{Covariance selection}, Biometrics 28 (1972), 157--175.
+ \bibitem{grone} R. Grone, C. R. Johnson, E. M. S\'a and H. Wolkowicz, \emph{Positive definite completions of partial Hermitian matrices}, Linear Algebra Appl. 58 (1984), 109--124. \href{https://doi.org/10.1016/0024-3795(84)90207-6}{doi:10.1016/0024-3795(84)90207-6}.
+-\bibitem{signed} \emph{Zeta functions of signed graphs}, Linear and Multilinear Algebra, \href{https://doi.org/10.1080/03081087.2023.2296578}{doi:10.1080/03081087.2023.2296578} (abstract consulted).
+-\bibitem{storm} C. K. Storm, \emph{Properties determined by the Ihara zeta function of a graph}, Electron. J. Combin. 16 (2009), R84.
++\bibitem{signed} D. Li, Y. Hou and D. Wang, \emph{Zeta functions of signed graphs}, Linear Multilinear Algebra 72 (2024), no. 16, 2719--2731. \href{https://doi.org/10.1080/03081087.2023.2296578}{doi:10.1080/03081087.2023.2296578}.
++\bibitem{bass} H. Bass, \emph{The Ihara--Selberg zeta function of a tree lattice}, Internat. J. Math. 3 (1992), 717--797.
++\bibitem{wf} Y. Watanabe and K. Fukumizu, \emph{Graph zeta function in the Bethe free energy and loopy belief propagation}, Advances in Neural Information Processing Systems 22 (2009), 2017--2025.
++\bibitem{cooper} Y. Cooper, \emph{Properties determined by the Ihara zeta function of a graph}, Electron. J. Combin. 16 (2009), \#R84. \href{https://doi.org/10.37236/173}{doi:10.37236/173}.
+ \end{thebibliography}
+ \end{document}

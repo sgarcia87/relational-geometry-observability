@@ -1,0 +1,14 @@
+1. Censo del grafo de Peres
+   vértices 24, aristas 108, triángulos 96, 4-ciclos 504 (sin cuerda 288), tetraedros (bases) 24
+   espacio de ciclos 85; rango GF(2) de triángulos 72; triángulos + cuadrados 85; bits ocultos 13
+
+2. Homología del complejo de cliques (2-esqueleto: triángulos; 3-celdas: bases) sobre GF(2) y sobre Q
+   Q     : rangos ∂1,∂2,∂3 = 23,72,24;  Betti b0..b3 = [np.int64(1), np.int64(13), np.int64(0), np.int64(0)];  χ = -12
+   GF(2) : rangos ∂1,∂2,∂3 = 23,72,24;  Betti b0..b3 = [1, 13, 0, 0];  χ = -12
+
+3. El código de cuadrados: estructura detrás de [504, 13, 48]
+   dimensión del espacio plano en triángulos (módulo conmutación): 13
+   columnas nulas (cuadrados determinados por triángulos): 216; columnas no nulas distintas: 153; multiplicidades: [(1, 144), (16, 9)]
+   código completo: distancia mínima 48 (palabras de peso mínimo: 18); distribución [(48, 18), (64, 9), (80, 108), (88, 72), (96, 102), (104, 144)] …
+   código reducido (una copia de cada columna distinta): longitud 153, dimensión 13, distancia mínima 33; distribución [(33, 18), (50, 72), (51, 24), (58, 72), (64, 9), (65, 36), (67, 576), (68, 360), (69, 72), (74, 144), (75, 96), (76, 1296), (77, 1872), (78, 1344), (79, 576), (80, 144), (81, 88), (82, 216), (83, 648), (84, 360), (85, 72), (90, 72), (96, 6), (97, 18)]
+   ¿todas las columnas distintas tienen la misma multiplicidad? False

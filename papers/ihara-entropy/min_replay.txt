@@ -1,0 +1,3 @@
+clases de zeta con signaturas no equivalentes: 69
+   explicadas por árboles recolocados (2-núcleos con signo equivalentes ⇒ F idéntica a todos los órdenes): 68
+   no explicadas: 1 → [(6, 10, ['-25', '-17'])]

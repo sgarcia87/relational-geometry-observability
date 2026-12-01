@@ -1,0 +1,229 @@
+{
+  "B3_three_frames": {
+    "none": {
+      "classes": 1,
+      "fibre": 110592,
+      "hidden_bits": 16.75488750216347
+    },
+    "one_edge": {
+      "classes": 48,
+      "fibre": 2304,
+      "hidden_bits": 11.169925001442312
+    },
+    "path": {
+      "classes": 2304,
+      "fibre": 48,
+      "hidden_bits": 5.584962500721156
+    },
+    "triangle": {
+      "classes": 2304,
+      "fibre": 48,
+      "hidden_bits": 5.584962500721156
+    }
+  },
+  "Peres": {
+    "coalitions": {
+      "1": {
+        "full_witness": null,
+        "rank_histogram": {
+          "0": 24
+        },
+        "total": 24
+      },
+      "2": {
+        "full_witness": null,
+        "rank_histogram": {
+          "0": 108,
+          "1": 72,
+          "2": 96
+        },
+        "total": 276
+      },
+      "3": {
+        "full_witness": null,
+        "rank_histogram": {
+          "0": 96,
+          "1": 360,
+          "2": 288,
+          "3": 576,
+          "4": 704
+        },
+        "total": 2024
+      },
+      "4": {
+        "full_witness": null,
+        "rank_histogram": {
+          "0": 24,
+          "1": 594,
+          "3": 720,
+          "4": 3360,
+          "5": 3360,
+          "6": 2232,
+          "7": 336
+        },
+        "total": 10626
+      },
+      "5": {
+        "full_witness": null,
+        "rank_histogram": {
+          "1": 504,
+          "4": 1824,
+          "5": 7536,
+          "6": 13896,
+          "7": 12240,
+          "8": 5544,
+          "9": 864,
+          "10": 96
+        },
+        "total": 42504
+      },
+      "6": {
+        "full_witness": null,
+        "rank_histogram": {
+          "1": 252,
+          "4": 304,
+          "5": 3168,
+          "6": 14112,
+          "7": 36984,
+          "8": 46032,
+          "9": 24912,
+          "10": 7968,
+          "11": 720,
+          "12": 144
+        },
+        "total": 134596
+      },
+      "7": {
+        "full_witness": [
+          0,
+          1,
+          2,
+          4,
+          7,
+          12,
+          20
+        ],
+        "rank_histogram": {
+          "1": 72,
+          "5": 720,
+          "6": 5328,
+          "7": 25104,
+          "8": 89184,
+          "9": 120384,
+          "10": 76920,
+          "11": 24552,
+          "12": 3528,
+          "13": 312
+        },
+        "total": 346104
+      }
+    },
+    "edges": 108,
+    "local": {
+      "0": {
+        "ball_sizes": {
+          "1": 24
+        },
+        "rank_histogram": {
+          "0": 24
+        }
+      },
+      "1": {
+        "ball_sizes": {
+          "10": 24
+        },
+        "rank_histogram": {
+          "0": 24
+        }
+      },
+      "2": {
+        "ball_sizes": {
+          "24": 24
+        },
+        "rank_histogram": {
+          "13": 24
+        }
+      },
+      "3": {
+        "ball_sizes": {
+          "24": 24
+        },
+        "rank_histogram": {
+          "13": 24
+        }
+      }
+    },
+    "minimum_coalition": 7,
+    "total_coalitions_examined": 536154,
+    "triangles": 96,
+    "vertices": 24
+  },
+  "Q12_Q48": {
+    "all": {
+      "Q12_classes": 2048,
+      "Q12_fibres": [
+        2
+      ],
+      "Q48_classes": 24,
+      "Q48_fibres": [
+        2
+      ],
+      "components": 1
+    },
+    "blocks": {
+      "Q12_classes": 512,
+      "Q12_fibres": [
+        8
+      ],
+      "Q48_classes": 6,
+      "Q48_fibres": [
+        8
+      ],
+      "components": 3
+    },
+    "chain": {
+      "Q12_classes": 2048,
+      "Q12_fibres": [
+        2
+      ],
+      "Q48_classes": 24,
+      "Q48_fibres": [
+        2
+      ],
+      "components": 1
+    },
+    "none": {
+      "Q12_classes": 1,
+      "Q12_fibres": [
+        4096
+      ],
+      "Q48_classes": 1,
+      "Q48_fibres": [
+        48
+      ],
+      "components": 12
+    },
+    "one_bridge": {
+      "Q12_classes": 1024,
+      "Q12_fibres": [
+        4
+      ],
+      "Q48_classes": 12,
+      "Q48_fibres": [
+        4
+      ],
+      "components": 2
+    },
+    "two_bridges": {
+      "Q12_classes": 2048,
+      "Q12_fibres": [
+        2
+      ],
+      "Q48_classes": 24,
+      "Q48_fibres": [
+        2
+      ],
+      "components": 1
+    }
+  }
+}

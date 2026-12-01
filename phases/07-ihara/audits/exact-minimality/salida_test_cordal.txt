@@ -1,0 +1,14 @@
+Clases de zeta con signaturas no equivalentes sobre el MISMO grafo:
+   n=5, m=7: cordal True; F = suma por cliques − separadores (exacto hasta orden 10): True; mismo multiconjunto de cliques con signo: True
+   n=6, m=10: cordal False
+   n=6, m=11: cordal True; F = suma por cliques − separadores (exacto hasta orden 10): True; mismo multiconjunto de cliques con signo: True
+   n=6, m=11: cordal True; F = suma por cliques − separadores (exacto hasta orden 10): True; mismo multiconjunto de cliques con signo: True
+   n=6, m=11: cordal True; F = suma por cliques − separadores (exacto hasta orden 10): True; mismo multiconjunto de cliques con signo: True
+   n=6, m=11: cordal True; F = suma por cliques − separadores (exacto hasta orden 10): True; mismo multiconjunto de cliques con signo: True
+
+Separadores:
+   n=5, m=7: mismos separadores con signo: True  (((1, ()), 1),)
+   n=6, m=11: mismos separadores con signo: True  (((1, ()), 1),)
+   n=6, m=11: mismos separadores con signo: True  (((1, ()), 1),)
+   n=6, m=11: mismos separadores con signo: True  (((1, ()), 1),)
+   n=6, m=11: mismos separadores con signo: True  (((1, ()), 1),)

@@ -1,0 +1,14 @@
+n=5, m=7: ¿s₂ ≈ −s₁ (negación global)? True;  ¿coeficientes impares de F nulos? True;  bipartito False;  F₁ = F₂ hasta orden 10: True
+n=6, m=10: ¿s₂ ≈ −s₁ (negación global)? False;  ¿coeficientes impares de F nulos? True;  bipartito False;  F₁ = F₂ hasta orden 10: False
+n=6, m=11: ¿s₂ ≈ −s₁ (negación global)? False;  ¿coeficientes impares de F nulos? False;  bipartito False;  F₁ = F₂ hasta orden 10: True
+n=6, m=11: ¿s₂ ≈ −s₁ (negación global)? False;  ¿coeficientes impares de F nulos? False;  bipartito False;  F₁ = F₂ hasta orden 10: True
+n=6, m=11: ¿s₂ ≈ −s₁ (negación global)? False;  ¿coeficientes impares de F nulos? False;  bipartito False;  F₁ = F₂ hasta orden 10: True
+n=6, m=11: ¿s₂ ≈ −s₁ (negación global)? False;  ¿coeficientes impares de F nulos? False;  bipartito False;  F₁ = F₂ hasta orden 10: True
+
+F numérica a ρ = 0,2 y 0,3 (todas las clases no equivalentes del mismo grafo):
+   n=5, m=7: ρ=0.2: dispersión 1.1e-16; ρ=0.3: dispersión 1.1e-16
+   n=6, m=10: ρ=0.2: dispersión 1.6e-02; ρ=0.3: dispersión 1.1e-01
+   n=6, m=11: ρ=0.2: dispersión 0.0e+00; ρ=0.3: dispersión nan
+   n=6, m=11: ρ=0.2: dispersión 0.0e+00; ρ=0.3: dispersión 2.2e-16
+   n=6, m=11: ρ=0.2: dispersión 0.0e+00; ρ=0.3: dispersión 0.0e+00
+   n=6, m=11: ρ=0.2: dispersión 0.0e+00; ρ=0.3: dispersión 0.0e+00

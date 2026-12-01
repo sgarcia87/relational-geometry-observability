@@ -1,9 +1,9 @@
 # Relational geometry and observability
 
 **Metric ambiguity, correlation geometry, holonomy and spectral observability**  
-Working research v0.2 · 2026-12-01 · not peer reviewed
+Working research v0.3 · 2026-12-01 · not peer reviewed
 
-This project asks which relational observations determine geometry, and which dynamics can select a geometric dimension. It consolidates AIv1 phases XVI–XXII (including XVI.1 and the origins pilot). It is a mathematical and computational investigation, not a theory of emergent physical spacetime or gravity.
+This project asks which relational observations determine geometry, and which dynamics can select a geometric dimension. It consolidates AIv1 phases XVI–XXIII (including XVI.1 and the origins pilot). It is a mathematical and computational investigation, not a theory of emergent physical spacetime or gravity.
 
 ## Results
 
@@ -15,12 +15,16 @@ This project asks which relational observations determine geometry, and which dy
 | Higher-order visibility | The even-cycle / two odd-cycle family has identical unlabelled submatrix decks through order s−1, but different affine ranks; the first distinguishing deck is order s. | [XVII](phases/03-correlations/README.md) |
 | Dimension selection | On the relaxed centered PSD trace-one domain, a cubic–quadratic spectral functional selects a uniform rank-three spectrum for 7/18<α<5/9 (at least four available modes). The replicator flow can approach rank three or four at α=0.45. | [XVIII](phases/04-dimension-dynamics/README.md) |
 | Dynamic observability | For the same cycle family, the first unequal derivative of the chosen spectral cost is order (s−3)/2. This is a statement about exact derivatives, not a physical minimum observation time. | [XVIII](phases/04-dimension-dynamics/README.md) |
-
 | Locality and diffusion | Fixed-edge maxdet covariance recovers shortest-path distance in the weak-correlation limit. Equal-size tori with the same induced-subgraph decks below the compactification length have different intermediate diffusion dimensions; the deck is for the simple adjacency-based observer, not the full maxdet covariance. | [XIX](phases/05-locality/README.md) |
 | Signed orientations | A frustrated cycle of length n has maximum common edge correlation cos(π/n); local square balance does not ensure global balance. | [Origins pilot](phases/06-signed-holonomy/README.md) |
 | Ihara and maxdet | Near zero correlation, the leading correction to the signed Ihara expression is −ρ^(2g−2) Σ_e q_e², where q_e sums signed shortest-cycle incidences. A six-vertex signed witness has identical full zeta but different maxdet entropy (−8ρ⁴−40ρ⁶+O(ρ⁷)). | [XX](phases/07-ihara/README.md) |
 | Frame compatibility | Calibrated planar half-turns allow flat triangles in 3D but not 2D; pair traces need not determine the cycle holonomy. A cycle of SO(3) transports has exact feasibility threshold cos(π/n)/cos((π−θ)/n). | [XXI](phases/08-half-turns/README.md) |
 | Spin lifts | On the Peres 24-ray orthogonality graph, 2^13 central sign classes are triangle-flat and identical in SO(3). Square holonomies yield a binary [504,13,48] code; a minimum-weight twist changes the real four-component maxdet log determinant at fourth order by 768ρ⁴. | [XXII](phases/09-spin-lifts/README.md) |
+| Internal and external observers | In Peres, local radius-one cycle outputs convey 0 of 13 hidden bits; calibrated transports from 7 well-chosen centers suffice, with 312 minimal coalitions in two symmetry orbits. Seven measures access coverage under the stated protocol, not intrinsic information. A greedy 31-edge sufficient subset is not a proven minimum. | [XXIII](phases/10-observers/CONSOLIDATION.md) |
+
+## Mathematical note
+
+[Cycle-overlap corrections to signed Ihara zeta bounds for Gaussian maximum-determinant completions — working draft v0.2](papers/ihara-entropy/note.pdf) ([source](papers/ihara-entropy/note.tex), [verification](papers/ihara-entropy/README.md)). The exact finite census covers 4518 tree-gauge signings of connected cyclic simple graphs up to six vertices, grouped by (edge count, signed zeta). The single exceptional pair is minimal and unique up to switching and isomorphism within that range; the other 68 ambiguous groups have equal signed 2-cores. The paper is independent of the exploratory geometry and physical motivation. No priority claim or human peer review.
 
 ## Core definitions
 
@@ -35,13 +39,13 @@ These are chosen mathematical rules. The flow preserves the relaxed centered PSD
 
 ## Reproduction and audit status
 
-Run `python verify.py` for snapshot and original archive integrity; `python verify.py --replay` runs all nine main phase scripts in temporary copies. Install `requirements.txt` (NumPy, SciPy, NetworkX). Use `OPENBLAS_NUM_THREADS=1` for the archived numerical runs. See [REPRODUCE.md](REPRODUCE.md). Original ZIPs are retained byte for byte; the extracted presentation omits duplicate nested ZIPs and outer manifests. Independent AI-assisted audits of XVIII-GPT, XIX, the origins pilot, XX and XXI are now included. XXII awaits independent audit. See [AUDIT_STATUS.md](AUDIT_STATUS.md).
+Run `python verify.py` for snapshot and original archive integrity; `python verify.py --replay` runs all ten main phase scripts in temporary copies. Install `requirements.txt` (NumPy, SciPy, NetworkX, SymPy). Use `OPENBLAS_NUM_THREADS=1` for the archived numerical runs. See [REPRODUCE.md](REPRODUCE.md). Original ZIPs are retained byte for byte; the extracted presentation omits duplicate nested ZIPs and outer manifests. Independent AI-assisted audits of XVIII-GPT, XIX, the origins pilot, XX and XXI are now included. XXII and XXIII have also been independently reproduced. The integral homology control gives H1=Z^13; the distinct-check code is [153,13,33]. See [AUDIT_STATUS.md](AUDIT_STATUS.md).
 
 The XVIII run is a reconstructed protocol after an interrupted response; the retained data are the new execution (397/35 out of 432 trajectories at α=0.45), not a claim of byte-identical recovery of the lost run. The independent audit highlights that spectral rank is not intrinsic spatial dimension. The XVII audit distinguishes Gaussian and Rademacher latent variables; zero covariance need not imply independence outside the Gaussian model.
 
 ## Scope and prior art
 
-Regge calculus and angle deficits, Euclidean distance geometry (Schoenberg), the unsigned incidence/signless Laplacian rank identity, Spinoza–West's deck theorem and replicator dynamics are known mathematics. The notes state their applications and particular witnesses without claiming priority. See [REFERENCES.md](REFERENCES.md) and [RESUMEN.md](RESUMEN.md). The maxdet/Ihara connection has explicit prior art in Csikvári–Szegedy (2023); see XX. The matrix witness in XXI is a reducible lift, not an irreducible noncommutative example. The signed six-vertex witness is exact, but minimality and uniqueness are not established by the numerical entropy grouping in the audit. No human peer review or license selected. The earlier gravitational research III–XVI.1 remains a separate exploratory line; this snapshot does not contain its full consolidation or private correspondence.
+Regge calculus and angle deficits, Euclidean distance geometry (Schoenberg), the unsigned incidence/signless Laplacian rank identity, Spinoza–West's deck theorem and replicator dynamics are known mathematics. The notes state their applications and particular witnesses without claiming priority. See [REFERENCES.md](REFERENCES.md) and [RESUMEN.md](RESUMEN.md). The maxdet/Ihara connection has explicit prior art in Csikvári–Szegedy (2023); see XX. The matrix witness in XXI is a reducible lift, not an irreducible noncommutative example. The signed six-vertex witness and finite minimality/uniqueness classification are exact for the observer (edge count, signed zeta), as established in the subsequent audits and standalone note. No human peer review or license selected. The earlier gravitational research III–XVI.1 remains a separate exploratory line; this snapshot does not contain its full consolidation or private correspondence.
 
 ## Companion repositories
 

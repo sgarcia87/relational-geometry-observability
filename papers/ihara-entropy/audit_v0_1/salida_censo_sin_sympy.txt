@@ -1,0 +1,6 @@
+Connected cyclic graph atlas count: 129
+Gauge-fixed signings by n: {3: 2, 4: 16, 5: 190, 6: 4310}
+Groups (m, reciprocal signed zeta): 1043
+Inequivalent signings in groups: 69 same signed 2-core: 68
+Unique exceptional group: (6, 10, [8, 16], (1, 0, 0, 0, 4, 0, -8, 0, 30, 0, -56, 0, 4, 0, -120, 0, 457, 0, -456, 0, 144))
+Explicit pair: exact polynomial and norms verified.

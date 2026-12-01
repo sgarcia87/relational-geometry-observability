@@ -1,0 +1,8 @@
+1. Censo del grafo de Peres
+   vértices 24, aristas 108, triángulos 96, 4-ciclos 504 (sin cuerda 288), tetraedros (bases) 24
+   espacio de ciclos 85; rango GF(2) de triángulos 72; triángulos + cuadrados 85; bits ocultos 13
+testigo con 48 cuadrados negativos
+F escalar plano   : ['0', '-108', '192', '90', '1152', '-12516', '-57024', '198621']
+F escalar torcido : ['0', '-108', '192', '-102', '896', '-8932', '-22720', '111133']
+diferencia        : ['0', '0', '0', '192', '256', '-3584', '-34304', '87488']
+orden 4: 192 = 4·48: True;  versión espín (×4): 768

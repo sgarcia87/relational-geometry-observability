@@ -39,3 +39,6 @@ Reference: M. Waegell, P.K. Aravind, Parity proofs of the Kochen-Specker theorem
 ## 6. Reproduction
 
 Run `python3 -I verify.py > run.log`. Standard library only, no floating point. The script constructs the rays, cycles, tree gauge, nullspaces and exhaustive codeword census; verifies quaternion edge scalar parts and telescoping products by integers, computes the independent Taylor coefficients, and checks the known KS parity census. Check the original ZIPs independently with their included instructions. `sha256sum -c SHA256SUMS`. No GitHub changes. Next: review novelty of XX and this code, rather than automatically opening another speculative phase.
+
+## Later audit
+See [independent audit](audits/claude-xxii/LEEME.md) and [integral homology and exact verification](../../papers/ihara-entropy/README.md). Reduced distinct-check code [153,13,33]; H1(K;Z)=Z^13 with no torsion.

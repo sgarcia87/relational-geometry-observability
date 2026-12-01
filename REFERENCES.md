@@ -22,3 +22,8 @@ The original phase notes retain more detailed citations. No claim is made that a
 - M. Waegell and P. K. Aravind, Parity proofs of the Kochen-Specker theorem based on the 24 rays of Peres, Foundations of Physics 41 (2011), https://arxiv.org/abs/1103.6058.
 
 See the original notes for detailed references and caveats. The update does not establish priority.
+
+## XXIII and standalone Ihara note
+
+- [Group synchronization and observational protocol references](phases/10-observers/README.md).
+- [Revised bibliography and exact classification](papers/ihara-entropy/note.tex): Bass (1992), Cooper (2009), Li–Hou–Wang (2024), Watanabe–Fukumizu (2009), Csikvári–Szegedy (2023).

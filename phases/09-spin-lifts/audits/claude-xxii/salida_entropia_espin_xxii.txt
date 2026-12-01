@@ -1,0 +1,9 @@
+1. Censo del grafo de Peres
+   vértices 24, aristas 108, triángulos 96, 4-ciclos 504 (sin cuerda 288), tetraedros (bases) 24
+   espacio de ciclos 85; rango GF(2) de triángulos 72; triángulos + cuadrados 85; bits ocultos 13
+testigo: 48 cuadrados negativos
+ρ=0.03: (F_plano − F_torcido)/ρ⁴ = 782.575  (predicción 16k = 768);  residuos 7e-14, 6e-14
+ρ=0.02: (F_plano − F_torcido)/ρ⁴ = 781.727  (predicción 16k = 768);  residuos 2e-15, 1e-15
+ρ=0.015: (F_plano − F_torcido)/ρ⁴ = 779.695  (predicción 16k = 768);  residuos 2e-15, 4e-16
+escalar ρ=0,02: (F_plano − F_torcido)/ρ⁴ = 195.432 (predicción 4k = 192); F_espín/F_escalar = 4.0000000000
+coeficiente ρ⁴ del escalar plano estimado: 107.62 (GPT: 90)
