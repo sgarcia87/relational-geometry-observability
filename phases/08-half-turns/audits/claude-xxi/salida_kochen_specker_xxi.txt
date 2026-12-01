@@ -1,0 +1,5 @@
+rayos: 24; aristas de ortogonalidad: 108; bases ortogonales (4-cliques): 24
+¿4-coloreable? False;  ¿5-coloreable? True
+relaciones entre vecinos: 108; todas semigiros (traza −1): True;  la red es plana por construcción (marcos absolutos)
+Conclusión: existe una red de semigiros plana en 3D sobre un grafo que NO es 4-coloreable;
+la condición exacta es la dimensión ortogonal ≤ 4 (cuaterniones), no la 4-coloración.

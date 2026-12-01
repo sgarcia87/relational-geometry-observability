@@ -1,0 +1,39 @@
+1. Teorema M(d): búsqueda exhaustiva de familias de 2-subconjuntos que se cortan en exactamente un elemento
+   d=2: M(d) = 2
+   d=3: M(d) = 4   ← única dimensión con M(d) > d
+   d=4: M(d) = 4
+   d=5: M(d) = 5
+   d=6: M(d) = 6
+   d=7: M(d) = 7
+   d=8: M(d) = 8
+
+2. Producto de tres semigiros: tr H = 4·det Gram(a,b,c) − 1, y la ambigüedad es el signo de (a·b)(b·c)(c·a)
+   2000 ternas aleatorias: error máximo 2.9e-15 (det Gram = 1 − Σcos² + 2·cos·cos·cos)
+   terna con c₊: |cosenos| = [np.float64(0.5), np.float64(0.5), np.float64(0.5)], signo del producto +1, tr(R_iR_j) = [np.float64(0.0), np.float64(0.0), np.float64(0.0)], holonomía 90.0°
+   terna con c₋: |cosenos| = [np.float64(0.5), np.float64(0.5), np.float64(0.5)], signo del producto -1, tr(R_iR_j) = [np.float64(0.0), np.float64(0.0), np.float64(0.0)], holonomía 180.0°
+   729 ternas: 30 firmas de trazas por pares; ambiguas: [(np.float64(0.0), np.float64(0.0), np.float64(0.0))] → (tr H, signo): [(np.float64(-1.0), -1), (np.float64(1.0), 1)]
+
+3. Umbral ρ_max = cos(π/n)/cos((π−θ)/n) en ciclos de transportes SO(3) con calibración NO uniforme (máxima entropía por bloques)
+   n=3, θ=  0°: ρ_max = 1.000000; 0,995·ρ_max: factible; 1,005·ρ_max: —
+   n=3, θ= 60°: ρ_max = 0.652704; 0,995·ρ_max: factible; 1,005·ρ_max: no factible
+   n=3, θ=120°: ρ_max = 0.532089; 0,995·ρ_max: factible; 1,005·ρ_max: no factible
+   n=3, θ=180°: ρ_max = 0.500000; 0,995·ρ_max: factible; 1,005·ρ_max: no factible
+   n=4, θ=  0°: ρ_max = 1.000000; 0,995·ρ_max: factible; 1,005·ρ_max: —
+   n=4, θ= 60°: ρ_max = 0.816497; 0,995·ρ_max: factible; 1,005·ρ_max: no factible
+   n=4, θ=120°: ρ_max = 0.732051; 0,995·ρ_max: factible; 1,005·ρ_max: no factible
+   n=4, θ=180°: ρ_max = 0.707107; 0,995·ρ_max: factible; 1,005·ρ_max: no factible
+   n=5, θ=  0°: ρ_max = 1.000000; 0,995·ρ_max: factible; 1,005·ρ_max: —
+   n=5, θ= 60°: ρ_max = 0.885579; 0,995·ρ_max: factible; 1,005·ρ_max: no factible
+   n=5, θ=120°: ρ_max = 0.827091; 0,995·ρ_max: factible; 1,005·ρ_max: no factible
+   n=5, θ=180°: ρ_max = 0.809017; 0,995·ρ_max: factible; 1,005·ρ_max: no factible
+   n=7, θ=  0°: ρ_max = 1.000000; 0,995·ρ_max: factible; 1,005·ρ_max: —
+   n=7, θ= 60°: ρ_max = 0.942857; 0,995·ρ_max: factible; 1,005·ρ_max: no factible
+   n=7, θ=120°: ρ_max = 0.911146; 0,995·ρ_max: factible; 1,005·ρ_max: no factible
+   n=7, θ=180°: ρ_max = 0.900969; 0,995·ρ_max: factible; 1,005·ρ_max: no factible
+
+4. Corrección matricial F − Z = −ρ^(2g−2)·Σ‖S_e‖²_F con rotaciones aleatorias
+   triángulo g=3: predicho   -9.0000;  medido ρ=0,02:   -8.7387, ρ=0,01:   -8.8667
+   K4        g=3: predicho  -39.9052;  medido ρ=0,02:  -39.9142, ρ=0,01:  -39.8916
+   C4        g=4: predicho  -12.0000;  medido ρ=0,02:  -11.9161, ρ=0,01:  -11.9792
+   K2,3      g=4: predicho  -66.7489;  medido ρ=0,02:  -66.5215, ρ=0,01:  -66.6453
+   triángulo, det cerrado (1−3ρ²+2ρ³)(1−3ρ²+2ρ³cosθ)²: |diferencia| = 0.0e+00

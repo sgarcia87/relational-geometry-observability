@@ -1,0 +1,31 @@
+{
+  "versions": {
+    "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "networkx": "3.6.1"
+  },
+  "received_manifest_entries": {
+    "XVIII-Claude.zip": 6,
+    "auditoria-XVIII-GPT.zip": 6
+  },
+  "replays": {
+    "salida_xviii_maxent.txt": {
+      "byte_identical": true,
+      "sha256": "6bde3f3d5a558359bb1571c62f2bc0b99f33563915e0d50f7e9604994a3f024e"
+    },
+    "salida_xviii_extra.txt": {
+      "byte_identical": true,
+      "sha256": "4690cca79d38219f51f4081d1892561871e0a7846170b7e882d2ad1d1964a8e1"
+    },
+    "salida_check_xviii_gpt.txt": {
+      "byte_identical": true,
+      "sha256": "68d7ed0041cf762a603352327c6c897be8b36601c6cacd96478c039d8a02d168"
+    },
+    "salida_local_spectral_xviii.txt": {
+      "byte_identical": true,
+      "sha256": "972d9a85351b3d5d436c1386f2aa8f7bf374b41c595a9f7ef3cce652bcb059b6"
+    }
+  },
+  "claude_results_json_byte_identical": true
+}

@@ -1,0 +1,34 @@
+1. Umbral de completabilidad del anillo negativo: ρ ≤ cos(π/W)
+   W= 3: Gram de ángulos kπ/W: |x_e| = cos(π/W) = 0.500000, holonomía -1, rango 2;  BJT: ρ = 0,999·cos True, ρ = cos True, ρ = 1,001·cos False
+   W= 4: Gram de ángulos kπ/W: |x_e| = cos(π/W) = 0.707107, holonomía -1, rango 2;  BJT: ρ = 0,999·cos True, ρ = cos True, ρ = 1,001·cos False
+   W= 5: Gram de ángulos kπ/W: |x_e| = cos(π/W) = 0.809017, holonomía -1, rango 2;  BJT: ρ = 0,999·cos True, ρ = cos True, ρ = 1,001·cos False
+   W= 6: Gram de ángulos kπ/W: |x_e| = cos(π/W) = 0.866025, holonomía -1, rango 2;  BJT: ρ = 0,999·cos True, ρ = cos True, ρ = 1,001·cos False
+   W= 8: Gram de ángulos kπ/W: |x_e| = cos(π/W) = 0.923880, holonomía -1, rango 2;  BJT: ρ = 0,999·cos True, ρ = cos True, ρ = 1,001·cos False
+   W=12: Gram de ángulos kπ/W: |x_e| = cos(π/W) = 0.965926, holonomía -1, rango 2;  BJT: ρ = 0,999·cos True, ρ = cos True, ρ = 1,001·cos False
+
+2. Coeficiente 2·h(C) del monomio del ciclo y diferencia F₊ − F₋ en anillos
+   W=4: ρ=0.3: (F₊−F₋)/(4ρ^W) = 1.04160580, frente a zeta con signo 1.04158302;  ρ=0.2: (F₊−F₋)/(4ρ^W) = 1.00879291, frente a zeta con signo 1.00879205;  ρ=0.1: (F₊−F₋)/(4ρ^W) = 1.00058496, frente a zeta con signo 1.00058496
+   W=5: ρ=0.3: (F₊−F₋)/(4ρ^W) = 1.00583483, frente a zeta con signo 1.00583285;  ρ=0.2: (F₊−F₋)/(4ρ^W) = 1.00057852, frente a zeta con signo 1.00057848;  ρ=0.1: (F₊−F₋)/(4ρ^W) = 1.00000975, frente a zeta con signo 1.00000975
+   W=6: ρ=0.3: (F₊−F₋)/(4ρ^W) = 1.00078478, frente a zeta con signo 1.00078460;  ρ=0.2: (F₊−F₋)/(4ρ^W) = 1.00003480, frente a zeta con signo 1.00003480;  ρ=0.1: (F₊−F₋)/(4ρ^W) = 1.00000015, frente a zeta con signo 1.00000015
+   W=8: ρ=0.3: (F₊−F₋)/(4ρ^W) = 1.00001198, frente a zeta con signo 1.00001197;  ρ=0.2: (F₊−F₋)/(4ρ^W) = 1.00000010, frente a zeta con signo 1.00000010;  ρ=0.1: (F₊−F₋)/(4ρ^W) = 1.00000000, frente a zeta con signo 1.00000001
+
+3. ¿De qué orden es el resto de F₊ − F₋ − 4ρ^W en el anillo? (GPT: O(ρ^(W+2)))
+   W=4: orden aparente del resto entre ρ=0.4 y 0.3: 7.88  (R = 1.348e-03, (4/3)ρ^(3W) = 7.086e-07)
+   W=4: orden aparente del resto entre ρ=0.3 y 0.2: 7.83  (R = 5.627e-05, (4/3)ρ^(3W) = 5.461e-09)
+   W=6: orden aparente del resto entre ρ=0.4 y 0.3: 13.37  (R = 2.288e-06, (4/3)ρ^(3W) = 5.166e-10)
+   W=6: orden aparente del resto entre ρ=0.3 y 0.2: 13.68  (R = 8.910e-09, (4/3)ρ^(3W) = 3.495e-13)
+   W=8: orden aparente del resto entre ρ=0.4 y 0.3: 19.35  (R = 3.143e-09, (4/3)ρ^(3W) = 3.766e-13)
+   W=8: orden aparente del resto entre ρ=0.3 y 0.2: 19.70  (R = 1.069e-12, (4/3)ρ^(3W) = 2.237e-17)
+
+4. Escalera C_W × P_2: costura negativa en los dos anillos; plaquetas positivas
+   W=4: plaquetas [1]; (F₊−F₋)/(8ρ^W) → ρ=0.2: 1.055503, ρ=0.1: 1.017934, ρ=0.05: 1.004860
+   W=5: plaquetas [1]; (F₊−F₋)/(8ρ^W) → ρ=0.2: 1.127482, ρ=0.1: 1.044432, ρ=0.05: 1.012132
+   W=6: plaquetas [1]; (F₊−F₋)/(8ρ^W) → ρ=0.2: 1.235015, ρ=0.1: 1.080510, ρ=0.05: 1.021874
+
+5. Ihara–Bass con signos: −log det(I − uB_s) = −[(m−n)log(1−u²) + log det(I − uA_s + u²(D−I))]
+   anillo W=6 negativo         : |diferencia Ihara–Bass| = 8.8e-17;  F_maxent − [m log(1−u²) + log ζ_s(u)] = -5.943e-07
+   escalera W=5 con costuras   : |diferencia Ihara–Bass| = 5.1e-16;  F_maxent − [m log(1−u²) + log ζ_s(u)] = -1.468e-03
+   K4 con un triángulo negativo: |diferencia Ihara–Bass| = 2.7e-16;  F_maxent − [m log(1−u²) + log ζ_s(u)] = -1.583e-02
+
+6. Clases de conmutación de K4: 2^(m−n+c) = 2^3 = 8, determinadas por las holonomías de los triángulos
+   clases 8; holonomías distintas por clase: [1, 1, 1, 1, 1, 1, 1, 1]; vectores de holonomía distintos entre clases: 8

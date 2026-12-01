@@ -1,0 +1,6 @@
+W=4: coeficientes no nulos de F₊ − F₋ hasta orden 10: [(4, '4'), (8, '24'), (10, '-64')]
+W=5: coeficientes no nulos de F₊ − F₋ hasta orden 13: [(5, '4'), (11, '40'), (13, '-100')]
+W=6: coeficientes no nulos de F₊ − F₋ hasta orden 16: [(6, '4'), (14, '60'), (16, '-144')]
+W=7: coeficientes no nulos de F₊ − F₋ hasta orden 19: [(7, '4'), (17, '84'), (19, '-196')]
+W=8: coeficientes no nulos de F₊ − F₋ hasta orden 22: [(8, '4'), (20, '112'), (22, '-256')]
+Patrón (W = 4..8): F₊ − F₋ = 4ρ^W + 2W(W−1)ρ^(3W−4) − 4W²ρ^(3W−2) + O(ρ^(3W))

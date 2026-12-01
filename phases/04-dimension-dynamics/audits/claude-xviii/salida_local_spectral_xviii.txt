@@ -1,0 +1,30 @@
+1D anillo 216: multiplicidades de los primeros niveles [2, 2, 2, 2]
+   simetría exacta          soporte final 4; puntos distintos 216/216; vecinos conservados 1.00
+   ruptura 1e-9, semilla 0  soporte final 4; puntos distintos 216/216; vecinos conservados 1.00
+   ruptura 1e-9, semilla 1  soporte final 4; puntos distintos 216/216; vecinos conservados 1.00
+   referencia (primer nivel completo, 2 modos): puntos distintos 216/216; vecinos conservados 1.00
+1D cadena abierta 216: multiplicidades de los primeros niveles [1, 1, 1, 1]
+   simetría exacta          soporte final 3; puntos distintos 216/216; vecinos conservados 1.00
+   ruptura 1e-9, semilla 0  soporte final 3; puntos distintos 216/216; vecinos conservados 1.00
+   ruptura 1e-9, semilla 1  soporte final 3; puntos distintos 216/216; vecinos conservados 1.00
+   referencia (primer nivel completo, 1 modos): puntos distintos 216/216; vecinos conservados 0.03
+2D toro 15×15: multiplicidades de los primeros niveles [4, 4, 4, 8]
+   simetría exacta          soporte final 4; puntos distintos 225/225; vecinos conservados 1.00
+   ruptura 1e-9, semilla 0  soporte final 4; puntos distintos 225/225; vecinos conservados 1.00
+   ruptura 1e-9, semilla 1  soporte final 4; puntos distintos 225/225; vecinos conservados 1.00
+   referencia (primer nivel completo, 4 modos): puntos distintos 225/225; vecinos conservados 1.00
+2D cuadrado abierto 15×15: multiplicidades de los primeros niveles [2, 1, 1, 1]
+   simetría exacta          soporte final 3; puntos distintos 225/225; vecinos conservados 0.50
+   ruptura 1e-9, semilla 0  soporte final 3; puntos distintos 225/225; vecinos conservados 0.50
+   ruptura 1e-9, semilla 1  soporte final 3; puntos distintos 225/225; vecinos conservados 0.50
+   referencia (primer nivel completo, 2 modos): puntos distintos 225/225; vecinos conservados 0.49
+3D toro 6×6×6: multiplicidades de los primeros niveles [6, 12, 14, 27]
+   simetría exacta          soporte final 6; puntos distintos 216/216; vecinos conservados 1.00
+   ruptura 1e-9, semilla 0  soporte final 4; puntos distintos 216/216; vecinos conservados 0.41
+   ruptura 1e-9, semilla 1  soporte final 3; puntos distintos 207/216; vecinos conservados 0.26
+   referencia (primer nivel completo, 6 modos): puntos distintos 216/216; vecinos conservados 1.00
+3D cubo abierto 6×6×6: multiplicidades de los primeros niveles [3, 1, 3, 2]
+   simetría exacta          soporte final 3; puntos distintos 216/216; vecinos conservados 0.64
+   ruptura 1e-9, semilla 0  soporte final 3; puntos distintos 216/216; vecinos conservados 0.64
+   ruptura 1e-9, semilla 1  soporte final 3; puntos distintos 216/216; vecinos conservados 0.64
+   referencia (primer nivel completo, 3 modos): puntos distintos 216/216; vecinos conservados 0.64

@@ -1,0 +1,23 @@
+(a) entropía por sitio h a ρ fijo (6-regulares, bipartitos, 216 nodos)
+  ρ=0.1  1D  circulante C216(1,3,5)           h = -0.0142248  4-ciclos/vértice  40.00  conexo True  err 1e-13
+  ρ=0.1  3D  toro 6x6x6                       h = -0.0147770  4-ciclos/vértice  12.00  conexo True  err 9e-16
+  ρ=0.1  expansor bipartito #0                h = -0.0149866  4-ciclos/vértice   3.11  conexo True  err 9e-16
+  ρ=0.1  18 bloques K6,6 disjuntos (dim 0)    h = -0.0136842  4-ciclos/vértice  75.00  conexo False  err 7e-16
+  ρ=0.1  anillo de 18 bloques K6,6 (conexo)   h = -0.0138134  4-ciclos/vértice  66.67  conexo True  err 1e-15
+  ρ=0.15  1D  circulante C216(1,3,5)           h = -0.0304415  4-ciclos/vértice  40.00  conexo True  err 9e-15
+  ρ=0.15  3D  toro 6x6x6                       h = -0.0326328  4-ciclos/vértice  12.00  conexo True  err 9e-14
+  ρ=0.15  expansor bipartito #0                h = -0.0335798  4-ciclos/vértice   3.11  conexo True  err 2e-15
+  ρ=0.15  18 bloques K6,6 disjuntos (dim 0)    h = -0.0285942  4-ciclos/vértice  75.00  conexo False  err 9e-16
+  ρ=0.15  anillo de 18 bloques K6,6 (conexo)   h = -0.0290510  4-ciclos/vértice  66.67  conexo True  err 2e-12
+
+(b) Δh frente a ρ⁴·Δ(4-ciclos/vértice), respecto del expansor
+  ρ=0.01: 1D 0.2495; 3D 0.2499; anillo 0.2490
+  ρ=0.02: 1D 0.2479; 3D 0.2495; anillo 0.2462
+  ρ=0.04: 1D 0.2418; 3D 0.2480; anillo 0.2358
+
+(c) recuperación de G desde las correlaciones etiquetadas (6 socios con mayor Σ_ij), ρ = 0.15
+  1D  circulante C216(1,3,5)           aciertos 1296/1296; segunda correlación máxima fuera de G = 0.0871
+  3D  toro 6x6x6                       aciertos 1296/1296; segunda correlación máxima fuera de G = 0.0449
+  expansor bipartito #0                aciertos 1296/1296; segunda correlación máxima fuera de G = 0.0635
+  18 bloques K6,6 disjuntos (dim 0)    aciertos 1296/1296; segunda correlación máxima fuera de G = 0.0924
+  anillo de 18 bloques K6,6 (conexo)   aciertos 1294/1296; segunda correlación máxima fuera de G = 0.1500

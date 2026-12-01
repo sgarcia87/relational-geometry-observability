@@ -1,0 +1,46 @@
+1. Teorema F − Z = −ρ^(2g−2)·Σ q_e² + O(ρ^(2g−1)): grafos con nombre y grafos aleatorios con signo
+   triángulo              g=3: predicho    -3;  medido ρ=0,02:    -2.884, ρ=0,01:    -2.941
+   diamante               g=3: predicho    -8;  medido ρ=0,02:    -7.769, ρ=0,01:    -7.882
+   C4                     g=4: predicho    -4;  medido ρ=0,02:    -3.994, ρ=0,01:    -3.998
+   K2,3                   g=4: predicho   -24;  medido ρ=0,02:   -23.938, ρ=0,01:   -23.985
+   K3,3                   g=4: predicho  -144;  medido ρ=0,02:  -143.427, ρ=0,01:  -143.856
+   cubo                   g=4: predicho   -48;  medido ρ=0,02:   -48.038, ρ=0,01:   -48.010
+   Petersen               g=5: predicho  -240;  medido ρ=0,02:  -249.694, ρ=0,01:  -246.879
+   C5                     g=5: predicho    -5;  medido ρ=0,02:    -5.011, ρ=0,01:    -5.478
+   aleatorio con signo #0 g=3: predicho   -12;  medido ρ=0,02:   -11.781, ρ=0,01:   -11.885
+   aleatorio con signo #1 g=3: predicho   -14;  medido ρ=0,02:   -13.780, ρ=0,01:   -13.885
+   aleatorio con signo #2 g=3: predicho    -8;  medido ρ=0,02:    -7.819, ρ=0,01:    -7.905
+   aleatorio con signo #3 g=3: predicho   -15;  medido ρ=0,02:   -14.743, ρ=0,01:   -14.866
+   aleatorio con signo #4 g=3: predicho   -17;  medido ρ=0,02:   -16.980, ρ=0,01:   -16.985
+   aleatorio con signo #5 g=3: predicho   -12;  medido ρ=0,02:   -11.779, ρ=0,01:   -11.885
+
+2. Contraejemplo: misma zeta con signo, distinta máxima entropía
+   trazas de B_s^k iguales para k = 1..20: True;  polinomio recíproco = el de GPT: True
+   g = 3; Σq² A = 16, B = 8
+   ρ=0.08: (F_A − F_B + 8ρ⁴)/ρ⁶ = -41.213  (GPT: −40)
+   ρ=0.04: (F_A − F_B + 8ρ⁴)/ρ⁶ = -40.297  (GPT: −40)
+   ρ=0.02: (F_A − F_B + 8ρ⁴)/ρ⁶ = -40.074  (GPT: −40)
+   ¿A y B equivalentes por reetiquetado y conmutación? False
+
+3. Octaedro con cancelación: todas las q_e = 0, primer residuo −108ρ⁶
+   q = {0}; ρ=0.04: (F − Z)/ρ⁶ = -108.346
+   q = {0}; ρ=0.02: (F − Z)/ρ⁶ = -108.086
+   q = {0}; ρ=0.01: (F − Z)/ρ⁶ = -108.022
+
+4. Anillo: solución paramétrica de GPT frente a la máxima entropía numérica, y su serie exacta
+   n=4, h=+1, t=0.1: ρ=0.100990; |F_paramétrica − F_maxent| = 2.8e-17
+   n=4, h=+1, t=0.25: ρ=0.264591; |F_paramétrica − F_maxent| = 5.6e-17
+   n=4, h=-1, t=0.1: ρ=0.099010; |F_paramétrica − F_maxent| = 2.1e-17
+   n=4, h=-1, t=0.25: ρ=0.235294; |F_paramétrica − F_maxent| = 2.8e-17
+   n=5, h=+1, t=0.1: ρ=0.100099; |F_paramétrica − F_maxent| = 9.7e-17
+   n=5, h=+1, t=0.25: ρ=0.253659; |F_paramétrica − F_maxent| = 0.0e+00
+   n=5, h=-1, t=0.1: ρ=0.099901; |F_paramétrica − F_maxent| = 4.2e-17
+   n=5, h=-1, t=0.25: ρ=0.246334; |F_paramétrica − F_maxent| = 1.1e-16
+   n=7, h=+1, t=0.1: ρ=0.100001; |F_paramétrica − F_maxent| = 3.5e-16
+   n=7, h=+1, t=0.25: ρ=0.250229; |F_paramétrica − F_maxent| = 0.0e+00
+   n=7, h=-1, t=0.1: ρ=0.099999; |F_paramétrica − F_maxent| = 1.4e-17
+   n=7, h=-1, t=0.25: ρ=0.249771; |F_paramétrica − F_maxent| = 1.1e-16
+   n=4: coeficientes no nulos de F₊ − F₋ hasta orden 13: [(4, '4'), (8, '24'), (10, '-64'), (12, '1216/3')]
+   n=5: coeficientes no nulos de F₊ − F₋ hasta orden 16: [(5, '4'), (11, '40'), (13, '-100'), (15, '184/3')]
+   n=6: coeficientes no nulos de F₊ − F₋ hasta orden 19: [(6, '4'), (14, '60'), (16, '-144'), (18, '256/3')]
+   n=7: coeficientes no nulos de F₊ − F₋ hasta orden 22: [(7, '4'), (17, '84'), (19, '-196'), (21, '340/3')]

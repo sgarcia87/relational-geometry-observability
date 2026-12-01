@@ -11,3 +11,14 @@ Selected precedents already identified in the original notes; not an exhaustive 
 - R. Laraki and P. Mertikopoulos, arXiv:1305.0967. Replicator / geometric gradient dynamics background.
 
 The original phase notes retain more detailed citations. No claim is made that any particular witness or derivation is bibliographically new.
+
+## XIX–XXII
+
+- A. P. Dempster, Covariance selection, Biometrics 28 (1972), 157–175.
+- P. Csikvári and B. Szegedy, On Sidorenko's conjecture for determinants and Gaussian Markov random fields, Random Structures & Algorithms 62 (2023), 335–375. https://arxiv.org/abs/1801.08425 (Section 9: unsigned Ihara bound).
+- Y. Watanabe and K. Fukumizu, Graph Zeta Function in the Bethe Free Energy and Loopy Belief Propagation, NeurIPS 2009.
+- J. K. Johnson, V. Y. Chernyak and M. Chertkov, Orbit-Product Representation and Correction of Gaussian Belief Propagation, ICML 2009.
+- A. Singer and H.-T. Wu, Vector diffusion maps and the connection Laplacian, CPAM 65 (2012), https://arxiv.org/abs/1102.0075.
+- M. Waegell and P. K. Aravind, Parity proofs of the Kochen-Specker theorem based on the 24 rays of Peres, Foundations of Physics 41 (2011), https://arxiv.org/abs/1103.6058.
+
+See the original notes for detailed references and caveats. The update does not establish priority.

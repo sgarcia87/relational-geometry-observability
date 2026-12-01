@@ -1,0 +1,167 @@
+{
+  "cycles": [
+    {
+      "W": 3,
+      "logdet_coeff": "4",
+      "normalized_heat_derivative": "4"
+    },
+    {
+      "W": 4,
+      "logdet_coeff": "4",
+      "normalized_heat_derivative": "4"
+    },
+    {
+      "W": 5,
+      "logdet_coeff": "4",
+      "normalized_heat_derivative": "4"
+    },
+    {
+      "W": 6,
+      "logdet_coeff": "4",
+      "normalized_heat_derivative": "4"
+    },
+    {
+      "W": 7,
+      "logdet_coeff": "4",
+      "normalized_heat_derivative": "4"
+    },
+    {
+      "W": 8,
+      "logdet_coeff": "4",
+      "normalized_heat_derivative": "4"
+    },
+    {
+      "W": 9,
+      "logdet_coeff": "4",
+      "normalized_heat_derivative": "4"
+    },
+    {
+      "W": 10,
+      "logdet_coeff": "4",
+      "normalized_heat_derivative": "4"
+    },
+    {
+      "W": 11,
+      "logdet_coeff": "4",
+      "normalized_heat_derivative": "4"
+    },
+    {
+      "W": 12,
+      "logdet_coeff": "4",
+      "normalized_heat_derivative": "4"
+    }
+  ],
+  "weighted_cycles": [
+    {
+      "W": 3,
+      "product": 6,
+      "difference": "24"
+    },
+    {
+      "W": 4,
+      "product": 6,
+      "difference": "24"
+    },
+    {
+      "W": 5,
+      "product": 12,
+      "difference": "48"
+    },
+    {
+      "W": 6,
+      "product": 36,
+      "difference": "144"
+    },
+    {
+      "W": 7,
+      "product": 36,
+      "difference": "144"
+    },
+    {
+      "W": 8,
+      "product": 72,
+      "difference": "288"
+    },
+    {
+      "W": 9,
+      "product": 216,
+      "difference": "864"
+    },
+    {
+      "W": 10,
+      "product": 216,
+      "difference": "864"
+    },
+    {
+      "W": 11,
+      "product": 432,
+      "difference": "1728"
+    },
+    {
+      "W": 12,
+      "product": 1296,
+      "difference": "5184"
+    }
+  ],
+  "gauge_controls": 10,
+  "ladders": [
+    {
+      "W": 4,
+      "n": 8,
+      "plaquettes": 4,
+      "logdet_coeff": "8",
+      "per_vertex": "1",
+      "heat_derivative": "4"
+    },
+    {
+      "W": 5,
+      "n": 10,
+      "plaquettes": 5,
+      "logdet_coeff": "8",
+      "per_vertex": "4/5",
+      "heat_derivative": "4"
+    },
+    {
+      "W": 6,
+      "n": 12,
+      "plaquettes": 6,
+      "logdet_coeff": "8",
+      "per_vertex": "2/3",
+      "heat_derivative": "4"
+    },
+    {
+      "W": 7,
+      "n": 14,
+      "plaquettes": 7,
+      "logdet_coeff": "8",
+      "per_vertex": "4/7",
+      "heat_derivative": "4"
+    },
+    {
+      "W": 8,
+      "n": 16,
+      "plaquettes": 8,
+      "logdet_coeff": "8",
+      "per_vertex": "1/2",
+      "heat_derivative": "4"
+    },
+    {
+      "W": 9,
+      "n": 18,
+      "plaquettes": 9,
+      "logdet_coeff": "8",
+      "per_vertex": "4/9",
+      "heat_derivative": "4"
+    },
+    {
+      "W": 10,
+      "n": 20,
+      "plaquettes": 10,
+      "logdet_coeff": "8",
+      "per_vertex": "2/5",
+      "heat_derivative": "4"
+    }
+  ],
+  "K4_switching_classes": 8,
+  "assertions": 5645
+}

@@ -1,9 +1,9 @@
 # Relational geometry and observability
 
-**Metric ambiguity, correlation geometry and spectral dimension selection**  
-Working research v0.1 · 2026-12-01 · not peer reviewed
+**Metric ambiguity, correlation geometry, holonomy and spectral observability**  
+Working research v0.2 · 2026-12-01 · not peer reviewed
 
-This project asks which relational observations determine geometry, and which dynamics can select a geometric dimension. It consolidates AIv1 phases XVI, XVI.1, XVII and XVIII. It is a mathematical and computational investigation, not a theory of emergent physical spacetime or gravity.
+This project asks which relational observations determine geometry, and which dynamics can select a geometric dimension. It consolidates AIv1 phases XVI–XXII (including XVI.1 and the origins pilot). It is a mathematical and computational investigation, not a theory of emergent physical spacetime or gravity.
 
 ## Results
 
@@ -16,6 +16,12 @@ This project asks which relational observations determine geometry, and which dy
 | Dimension selection | On the relaxed centered PSD trace-one domain, a cubic–quadratic spectral functional selects a uniform rank-three spectrum for 7/18<α<5/9 (at least four available modes). The replicator flow can approach rank three or four at α=0.45. | [XVIII](phases/04-dimension-dynamics/README.md) |
 | Dynamic observability | For the same cycle family, the first unequal derivative of the chosen spectral cost is order (s−3)/2. This is a statement about exact derivatives, not a physical minimum observation time. | [XVIII](phases/04-dimension-dynamics/README.md) |
 
+| Locality and diffusion | Fixed-edge maxdet covariance recovers shortest-path distance in the weak-correlation limit. Equal-size tori with the same induced-subgraph decks below the compactification length have different intermediate diffusion dimensions; the deck is for the simple adjacency-based observer, not the full maxdet covariance. | [XIX](phases/05-locality/README.md) |
+| Signed orientations | A frustrated cycle of length n has maximum common edge correlation cos(π/n); local square balance does not ensure global balance. | [Origins pilot](phases/06-signed-holonomy/README.md) |
+| Ihara and maxdet | Near zero correlation, the leading correction to the signed Ihara expression is −ρ^(2g−2) Σ_e q_e², where q_e sums signed shortest-cycle incidences. A six-vertex signed witness has identical full zeta but different maxdet entropy (−8ρ⁴−40ρ⁶+O(ρ⁷)). | [XX](phases/07-ihara/README.md) |
+| Frame compatibility | Calibrated planar half-turns allow flat triangles in 3D but not 2D; pair traces need not determine the cycle holonomy. A cycle of SO(3) transports has exact feasibility threshold cos(π/n)/cos((π−θ)/n). | [XXI](phases/08-half-turns/README.md) |
+| Spin lifts | On the Peres 24-ray orthogonality graph, 2^13 central sign classes are triangle-flat and identical in SO(3). Square holonomies yield a binary [504,13,48] code; a minimum-weight twist changes the real four-component maxdet log determinant at fourth order by 768ρ⁴. | [XXII](phases/09-spin-lifts/README.md) |
+
 ## Core definitions
 
 For a real symmetric correlation matrix C with unit diagonal, let J=I−11ᵀ/n. The distance convention is dᵢⱼ²=2(1−Cᵢⱼ). The centered Gram matrix B=JCJ is positive semidefinite exactly when these data admit a Euclidean representation; the minimum affine embedding dimension is rank(B). A genuine joint correlation matrix C must itself be positive semidefinite, which is a stronger requirement. Coincident elements are possible.
@@ -27,15 +33,15 @@ For nonzero B, put P=B/tr(B). The selected spectral cost and dynamics are
 
 These are chosen mathematical rules. The flow preserves the relaxed centered PSD domain, trace and initial eigenspaces; it does not guarantee a unit-diagonal correlation lift at fixed scale and mean, and does not derive locality or spatial orientation. Exact positive eigenvalues disappear only asymptotically. The simulation classification uses inverse purity, not exact rank.
 
-## Reproduction
+## Reproduction and audit status
 
-The four phase directories contain the original notes, scripts, archived results and available audit materials. The original complete ZIPs are preserved byte for byte in `archive/`; the extracted copies omit duplicate nested archives and their original outer manifests. Run `python verify.py` for snapshot integrity and `python verify.py --replay` to execute all four phase scripts in temporary copies and compare their JSON and stdout with the recorded results. The first three require only Python 3; XVIII requires NumPy. Floating-point results may differ across platforms; exact combinatorial counts should not. The original archives retain their own manifests. See [REPRODUCE.md](REPRODUCE.md).
+Run `python verify.py` for snapshot and original archive integrity; `python verify.py --replay` runs all nine main phase scripts in temporary copies. Install `requirements.txt` (NumPy, SciPy, NetworkX). Use `OPENBLAS_NUM_THREADS=1` for the archived numerical runs. See [REPRODUCE.md](REPRODUCE.md). Original ZIPs are retained byte for byte; the extracted presentation omits duplicate nested ZIPs and outer manifests. Independent AI-assisted audits of XVIII-GPT, XIX, the origins pilot, XX and XXI are now included. XXII awaits independent audit. See [AUDIT_STATUS.md](AUDIT_STATUS.md).
 
-The XVIII run is a reconstructed protocol after an interrupted response; the retained data are the new execution (397/35 out of 432 trajectories at α=0.45), not a claim of byte-identical recovery of the lost run. The independent audit of XVIII is pending. The supplied XVII audit is preserved, including the distinction between Gaussian and Rademacher latent variables; zero covariance need not imply independence outside the Gaussian model.
+The XVIII run is a reconstructed protocol after an interrupted response; the retained data are the new execution (397/35 out of 432 trajectories at α=0.45), not a claim of byte-identical recovery of the lost run. The independent audit highlights that spectral rank is not intrinsic spatial dimension. The XVII audit distinguishes Gaussian and Rademacher latent variables; zero covariance need not imply independence outside the Gaussian model.
 
 ## Scope and prior art
 
-Regge calculus and angle deficits, Euclidean distance geometry (Schoenberg), the unsigned incidence/signless Laplacian rank identity, Spinoza–West's deck theorem and replicator dynamics are known mathematics. The notes state their applications and particular witnesses without claiming priority. See [REFERENCES.md](REFERENCES.md) and [RESUMEN.md](RESUMEN.md). No human peer review or license selected. The earlier gravitational research III–XVI.1 remains a separate exploratory line; this snapshot does not contain its full consolidation or private correspondence.
+Regge calculus and angle deficits, Euclidean distance geometry (Schoenberg), the unsigned incidence/signless Laplacian rank identity, Spinoza–West's deck theorem and replicator dynamics are known mathematics. The notes state their applications and particular witnesses without claiming priority. See [REFERENCES.md](REFERENCES.md) and [RESUMEN.md](RESUMEN.md). The maxdet/Ihara connection has explicit prior art in Csikvári–Szegedy (2023); see XX. The matrix witness in XXI is a reducible lift, not an irreducible noncommutative example. The signed six-vertex witness is exact, but minimality and uniqueness are not established by the numerical entropy grouping in the audit. No human peer review or license selected. The earlier gravitational research III–XVI.1 remains a separate exploratory line; this snapshot does not contain its full consolidation or private correspondence.
 
 ## Companion repositories
 

@@ -1,0 +1,35 @@
+1. Comprobación de Ihara–Bass: −log det(I − uB) frente a la fórmula de determinante n×n (u = 0,15)
+   C4                     |diferencia| = 1.6e-17
+   C6                     |diferencia| = 2.2e-17
+   C8                     |diferencia| = 1.4e-16
+   triángulo C3           |diferencia| = 1.7e-17
+   K2,3 (theta)           |diferencia| = 2.1e-16
+   K3,3                   |diferencia| = 6.6e-17
+   cubo Q3                |diferencia| = 4.4e-17
+   Petersen (cintura 5)   |diferencia| = 9.0e-16
+
+2. R(ρ) = log det Σ_maxent − [m log(1−ρ²) + log ζ(ρ)]: ¿a qué orden empieza la discrepancia?
+   C4                     cintura 4: R(0,02) = -2.556e-10  (log ζ(0,02) = 3.200e-07);  orden aparente de R ≈ 5.99;  R/ρ^(2g−2) = -3.994
+   C6                     cintura 6: R(0,02) = -2.550e-16  (log ζ(0,02) = 1.280e-10);  orden aparente de R ≈ 7.94;  R/ρ^(2g−2) = -24.903
+   C8                     cintura 8: R(0,02) = -3.916e-16  (log ζ(0,02) = 5.129e-14);  orden aparente de R ≈ -0.15;  R/ρ^(2g−2) = -239022109.803
+   triángulo C3           cintura 3: R(0,02) = -4.615e-07  (log ζ(0,02) = 1.600e-05);  orden aparente de R ≈ 3.95;  R/ρ^(2g−2) = -2.884
+   K2,3 (theta)           cintura 4: R(0,02) = -1.532e-09  (log ζ(0,02) = 9.600e-07);  orden aparente de R ≈ 5.99;  R/ρ^(2g−2) = -23.938
+   K3,3                   cintura 4: R(0,02) = -9.179e-09  (log ζ(0,02) = 2.881e-06);  orden aparente de R ≈ 5.98;  R/ρ^(2g−2) = -143.427
+   cubo Q3                cintura 4: R(0,02) = -3.074e-09  (log ζ(0,02) = 1.922e-06);  orden aparente de R ≈ 6.00;  R/ρ^(2g−2) = -48.038
+   Petersen (cintura 5)   cintura 5: R(0,02) = -6.392e-12  (log ζ(0,02) = 7.808e-08);  orden aparente de R ≈ 8.05;  R/ρ^(2g−2) = -249.694
+
+3. Familia de XVIII (216 nodos, 6-regulares, bipartitos), ρ = 0,15 y 0,10: entropía por sitio exacta frente a la de Bethe–zeta
+   ρ=0.1  1D circulante  h_maxent = -0.0142248   h_Bethe-zeta = -0.0139684   diferencia -2.56e-04
+   ρ=0.1  2D toro        h_maxent = -0.0145255   h_Bethe-zeta = -0.0144253   diferencia -1.00e-04
+   ρ=0.1  3D toro        h_maxent = -0.0147770   h_Bethe-zeta = -0.0147491   diferencia -2.79e-05
+   ρ=0.1  expansor #0    h_maxent = -0.0149866   h_Bethe-zeta = -0.0149828   diferencia -3.82e-06
+   ρ=0.15  1D circulante  h_maxent = -0.0304415   h_Bethe-zeta = -0.0273796   diferencia -3.06e-03
+   ρ=0.15  2D toro        h_maxent = -0.0315940   h_Bethe-zeta = -0.0303315   diferencia -1.26e-03
+   ρ=0.15  3D toro        h_maxent = -0.0326328   h_Bethe-zeta = -0.0322210   diferencia -4.12e-04
+   ρ=0.15  expansor #0    h_maxent = -0.0335798   h_Bethe-zeta = -0.0334957   diferencia -8.41e-05
+
+4. Primos del grafo (ciclos primitivos no retrocedentes, con orientación) por vértice, y segundo autovalor
+   1D circulante  primos/vértice de longitud 4, 6, 8: 20.00, 176.00, 3106.00;  |λ| no trivial máx = 5.970 (cota de Ramanujan 2√5 = 4.472)
+   2D toro        primos/vértice de longitud 4, 6, 8: 12.00, 84.00, 1362.00;  |λ| no trivial máx = 5.759 (cota de Ramanujan 2√5 = 4.472)
+   3D toro        primos/vértice de longitud 4, 6, 8: 6.00, 45.00, 630.00;  |λ| no trivial máx = 5.000 (cota de Ramanujan 2√5 = 4.472)
+   expansor #0    primos/vértice de longitud 4, 6, 8: 1.56, 24.19, 452.98;  |λ| no trivial máx = 4.349 (cota de Ramanujan 2√5 = 4.472)

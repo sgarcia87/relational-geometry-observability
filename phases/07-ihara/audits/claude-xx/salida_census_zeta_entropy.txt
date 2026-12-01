@@ -1,0 +1,7 @@
+signaturas probadas (módulo conmutación): 4518; clases de zeta con signo: 1043
+clases de zeta con ≥ 2 valores de entropía (ρ = 0,05): 1
+   n=6, m=10: 6 signaturas, entropías distintas 2, Σq² distintos [8, 16], ΔF máx = 5.063e-05
+por número de vértices: {6: 1}
+clases de zeta compartidas por grafos subyacentes distintos (hash WL): 63
+   de ellas, con 2-núcleos distintos (no solo árboles colgantes recolocados): 0
+clases ambiguas en las que Σq² coincide pero la entropía no (la diferencia aparece después del orden 2g−2): 0

@@ -1,0 +1,31 @@
+1. log det Σ = −mρ² + (2c4 − m/2)ρ⁴ + O(ρ⁶): 512 grafos bipartitos 3+3, Newton propio + extrapolación de Richardson
+   |coef. extrapolado − (2c4 − m/2)| máx = 6.03e-05;  |log det − expansión| máx (ρ ≤ 0,02) = 8.60e-09
+   control fuera del alcance, triángulo (no bipartito): (log det + mρ²)/ρ³ = 1.9556  (término ρ³ presente; la fórmula es solo para bipartitos)
+
+2. Contribución de un ciclo aislado de longitud ℓ: log det(C_ℓ) − ℓ·log(1 − ρ²) frente a 2ρ^ℓ
+   ℓ= 4: [Δ log det]/(2ρ^ℓ) → ρ=0.2: 0.931573, ρ=0.1: 0.980814, ρ=0.05: 0.995053
+   ℓ= 6: [Δ log det]/(2ρ^ℓ) → ρ=0.2: 0.995458, ρ=0.1: 0.999704, ρ=0.05: 0.999981
+   ℓ= 8: [Δ log det]/(2ρ^ℓ) → ρ=0.2: 0.999756, ρ=0.1: 0.999996, ρ=0.05: 0.999995
+   ℓ=10: [Δ log det]/(2ρ^ℓ) → ρ=0.2: 0.999988, ρ=0.1: 1.000000, ρ=0.05: 0.997371
+
+3. Contribución: entropía de máxima entropía en las tres familias de XIX (misma información local hasta W−1)
+   W=6, a=2, N=13824, ρ=0.1: Δh(G1−G3) = +4.722e-07 (pred. 2ρ^W/W = 3.333e-07); Δh(G2−G3) = +2.360e-07 (pred. ρ^W/W = 1.667e-07); residuo 2e-16
+   W=6, a=2, N=13824, ρ=0.15: Δh(G1−G3) = +7.813e-06 (pred. 2ρ^W/W = 3.797e-06); Δh(G2−G3) = +3.884e-06 (pred. ρ^W/W = 1.898e-06); residuo 2e-16
+   W=6, a=3, N=157464, ρ=0.1: Δh(G1−G3) = +4.722e-07 (pred. 2ρ^W/W = 3.333e-07); Δh(G2−G3) = +2.360e-07 (pred. ρ^W/W = 1.667e-07); residuo 2e-16
+   W=6, a=3, N=157464, ρ=0.15: Δh(G1−G3) = +7.813e-06 (pred. 2ρ^W/W = 3.797e-06); Δh(G2−G3) = +3.884e-06 (pred. ρ^W/W = 1.898e-06); residuo 2e-16
+   W=10, a=4, N=4096000, ρ=0.1: Δh(G1−G3) = +6.832e-11 (pred. 2ρ^W/W = 2.000e-11); Δh(G2−G3) = +3.416e-11 (pred. ρ^W/W = 1.000e-11); residuo 2e-16
+   W=10, a=4, N=4096000, ρ=0.15: Δh(G1−G3) = +1.189e-08 (pred. 2ρ^W/W = 1.153e-09); Δh(G2−G3) = +5.942e-09 (pred. ρ^W/W = 5.767e-10); residuo 2e-16
+
+4. Dimensión espectral por la fórmula de imágenes (Bessel), independiente de la suma de autovalores
+   t =     10: d_s = [np.float64(1.655396), np.float64(2.347467), np.float64(3.039539)]
+   t =    100: d_s = [np.float64(1.001256), np.float64(2.002513), np.float64(3.003769)]
+   t =   1000: d_s = [np.float64(1.000125), np.float64(2.00025), np.float64(2.8731)]
+
+5. Prueba exacta pequeña del teorema de decks (2D, W = 4): C4×C16 frente a C8×C8, N = 64, 4-regulares
+   q=2: decks iguales: True
+   q=3: decks iguales: True
+   q=4: decks iguales: False; diferencias {(4, (np.int64(2), np.int64(2), np.int64(2), np.int64(2))): (80, 64), (2, (np.int64(1), np.int64(1), np.int64(1), np.int64(1))): (6752, 6720), (1, (np.int64(0), np.int64(0), np.int64(1), np.int64(1))): (183616, 183680), (3, (np.int64(1), np.int64(1), np.int64(2), np.int64(2))): (832, 896), (0, (np.int64(0), np.int64(0), np.int64(0), np.int64(0))): (423168, 423152), (2, (np.int64(0), np.int64(1), np.int64(1), np.int64(2))): (20672, 20608)}
+   paseos cerrados por vértice de longitud k (3D, W = 6): tori (6,6,24), (6,12,12), (12,12,12)
+   (6, 6, 24): k=1..6 → [0, 6, 0, 90, 0, 1864]
+   (6, 12, 12): k=1..6 → [0, 6, 0, 90, 0, 1862]
+   (12, 12, 12): k=1..6 → [0, 6, 0, 90, 0, 1860]

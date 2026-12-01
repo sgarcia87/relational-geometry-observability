@@ -1,0 +1,934 @@
+{
+  "entropy": {
+    "graphs": 512,
+    "max_logdet_error_rho_0.02_or_0.01": 8.601329100355048e-09,
+    "max_coefficient_error_rho_0.01": 0.01348483075847895,
+    "examples": [
+      {
+        "name": "C6",
+        "m": 6,
+        "C4": 0,
+        "predicted": -3.0,
+        "estimated": {
+          "0.05": -3.0000094872678624,
+          "0.02": -3.000000239672179,
+          "0.01": -3.0000000188906695,
+          "0.005": -3.0000001991284386
+        }
+      },
+      {
+        "name": "K3,3",
+        "m": 9,
+        "C4": 9,
+        "predicted": 13.5,
+        "estimated": {
+          "0.05": 13.17168259061363,
+          "0.02": 13.446241693126632,
+          "0.01": 13.486515169252362,
+          "0.005": 13.496625827580724
+        }
+      },
+      {
+        "name": "P6",
+        "m": 5,
+        "C4": 0,
+        "predicted": -2.5,
+        "estimated": {
+          "0.05": -2.504174494781241,
+          "0.02": -2.500666865354502,
+          "0.01": -2.500166673658714,
+          "0.005": -2.5000420894941144
+        }
+      },
+      {
+        "name": "C4",
+        "m": 4,
+        "C4": 1,
+        "predicted": 0.0,
+        "estimated": {
+          "0.05": -0.013234518532745375,
+          "0.02": -0.0021307776886230617,
+          "0.01": -0.0005331685451210461,
+          "0.005": -0.00013332388578563004
+        }
+      }
+    ]
+  },
+  "flow": [
+    {
+      "graph": "path",
+      "rep": 0,
+      "rank_centered": 7,
+      "min_eigenvalue": 0.7169705129726429,
+      "error_to_optimum": 8.207080163273678e-13,
+      "logdet_gain": 0.0052134865879888415
+    },
+    {
+      "graph": "path",
+      "rep": 1,
+      "rank_centered": 7,
+      "min_eigenvalue": 0.7215719811860836,
+      "error_to_optimum": 2.112135397562302e-13,
+      "logdet_gain": 0.004579829330423835
+    },
+    {
+      "graph": "path",
+      "rep": 2,
+      "rank_centered": 7,
+      "min_eigenvalue": 0.7118853274195881,
+      "error_to_optimum": 1.0271218581610946e-12,
+      "logdet_gain": 0.006505894089095993
+    },
+    {
+      "graph": "path",
+      "rep": 3,
+      "rank_centered": 7,
+      "min_eigenvalue": 0.7307302170603088,
+      "error_to_optimum": 3.8281069260978195e-12,
+      "logdet_gain": 0.005743834616826815
+    },
+    {
+      "graph": "cycle",
+      "rep": 0,
+      "rank_centered": 7,
+      "min_eigenvalue": 0.6901342983314201,
+      "error_to_optimum": 1.6728849041279132e-12,
+      "logdet_gain": 0.0075666535363128895
+    },
+    {
+      "graph": "cycle",
+      "rep": 1,
+      "rank_centered": 7,
+      "min_eigenvalue": 0.7082775216930065,
+      "error_to_optimum": 1.0476797423404048e-12,
+      "logdet_gain": 0.0059298073911153715
+    },
+    {
+      "graph": "cycle",
+      "rep": 2,
+      "rank_centered": 7,
+      "min_eigenvalue": 0.7072895886773822,
+      "error_to_optimum": 5.87693409260032e-13,
+      "logdet_gain": 0.005372914538472773
+    },
+    {
+      "graph": "cycle",
+      "rep": 3,
+      "rank_centered": 7,
+      "min_eigenvalue": 0.6915013329543107,
+      "error_to_optimum": 7.943933346913986e-13,
+      "logdet_gain": 0.00609724309368273
+    },
+    {
+      "graph": "grid",
+      "rep": 0,
+      "rank_centered": 8,
+      "min_eigenvalue": 0.5855927625529425,
+      "error_to_optimum": 1.7842259518308658e-12,
+      "logdet_gain": 0.021056965978299036
+    },
+    {
+      "graph": "grid",
+      "rep": 1,
+      "rank_centered": 8,
+      "min_eigenvalue": 0.5754844744074896,
+      "error_to_optimum": 4.886919686016083e-12,
+      "logdet_gain": 0.026067938357587472
+    },
+    {
+      "graph": "grid",
+      "rep": 2,
+      "rank_centered": 8,
+      "min_eigenvalue": 0.582668649984987,
+      "error_to_optimum": 9.400373134179626e-12,
+      "logdet_gain": 0.021477977131460824
+    },
+    {
+      "graph": "grid",
+      "rep": 3,
+      "rank_centered": 8,
+      "min_eigenvalue": 0.595358766523997,
+      "error_to_optimum": 1.6556927757516008e-12,
+      "logdet_gain": 0.020535117039436168
+    },
+    {
+      "graph": "K3,3",
+      "rep": 0,
+      "rank_centered": 5,
+      "min_eigenvalue": 0.5428716348662238,
+      "error_to_optimum": 2.1051165290273653e-12,
+      "logdet_gain": 0.03336656401502172
+    },
+    {
+      "graph": "K3,3",
+      "rep": 1,
+      "rank_centered": 5,
+      "min_eigenvalue": 0.5461544113115469,
+      "error_to_optimum": 2.5496118039872274e-12,
+      "logdet_gain": 0.03173992752584312
+    },
+    {
+      "graph": "K3,3",
+      "rep": 2,
+      "rank_centered": 5,
+      "min_eigenvalue": 0.540338243490147,
+      "error_to_optimum": 6.438717843033888e-12,
+      "logdet_gain": 0.03578801392101941
+    },
+    {
+      "graph": "K3,3",
+      "rep": 3,
+      "rank_centered": 5,
+      "min_eigenvalue": 0.5435754925942416,
+      "error_to_optimum": 1.2063999662833286e-11,
+      "logdet_gain": 0.03336055037935648
+    },
+    {
+      "graph": "two_cycles",
+      "rep": 0,
+      "rank_centered": 7,
+      "min_eigenvalue": 0.6838096971365554,
+      "error_to_optimum": 1.7729376838724164e-12,
+      "logdet_gain": 0.011379023294963653
+    },
+    {
+      "graph": "two_cycles",
+      "rep": 1,
+      "rank_centered": 7,
+      "min_eigenvalue": 0.7007300415725728,
+      "error_to_optimum": 1.7150122941481803e-13,
+      "logdet_gain": 0.007470296920009056
+    },
+    {
+      "graph": "two_cycles",
+      "rep": 2,
+      "rank_centered": 7,
+      "min_eigenvalue": 0.6828210692725676,
+      "error_to_optimum": 1.876922161334259e-13,
+      "logdet_gain": 0.012031572432217141
+    },
+    {
+      "graph": "two_cycles",
+      "rep": 3,
+      "rank_centered": 7,
+      "min_eigenvalue": 0.6922712042866969,
+      "error_to_optimum": 6.862570064395716e-13,
+      "logdet_gain": 0.010023483982959408
+    }
+  ],
+  "weak_distance": [
+    {
+      "graph": "path6",
+      "rho": 0.08,
+      "pairs": 14,
+      "max_relative_coefficient_error": 1.3855583347321954e-13
+    },
+    {
+      "graph": "path6",
+      "rho": 0.04,
+      "pairs": 14,
+      "max_relative_coefficient_error": 1.3427037259816643e-12
+    },
+    {
+      "graph": "path6",
+      "rho": 0.02,
+      "pairs": 14,
+      "max_relative_coefficient_error": 4.884981308350689e-15
+    },
+    {
+      "graph": "C8",
+      "rho": 0.08,
+      "pairs": 28,
+      "max_relative_coefficient_error": 0.006399208579436433
+    },
+    {
+      "graph": "C8",
+      "rho": 0.04,
+      "pairs": 28,
+      "max_relative_coefficient_error": 0.0015999876928283197
+    },
+    {
+      "graph": "C8",
+      "rho": 0.02,
+      "pairs": 28,
+      "max_relative_coefficient_error": 0.0004000000533861403
+    },
+    {
+      "graph": "grid3x3",
+      "rho": 0.08,
+      "pairs": 36,
+      "max_relative_coefficient_error": 0.028931238087246736
+    },
+    {
+      "graph": "grid3x3",
+      "rho": 0.04,
+      "pairs": 36,
+      "max_relative_coefficient_error": 0.0074066261814230705
+    },
+    {
+      "graph": "grid3x3",
+      "rho": 0.02,
+      "pairs": 36,
+      "max_relative_coefficient_error": 0.00186288859748851
+    }
+  ],
+  "torus": [
+    {
+      "q": 2,
+      "W": 6,
+      "a": 2,
+      "vertices": 13824,
+      "root_ball_vertices": 7,
+      "first_difference": 6,
+      "derivative_differences": [
+        4,
+        2,
+        0
+      ]
+    },
+    {
+      "q": 2,
+      "W": 6,
+      "a": 3,
+      "vertices": 157464,
+      "root_ball_vertices": 7,
+      "first_difference": 6,
+      "derivative_differences": [
+        4,
+        2,
+        0
+      ]
+    },
+    {
+      "q": 2,
+      "W": 6,
+      "a": 4,
+      "vertices": 884736,
+      "root_ball_vertices": 7,
+      "first_difference": 6,
+      "derivative_differences": [
+        4,
+        2,
+        0
+      ]
+    },
+    {
+      "q": 3,
+      "W": 8,
+      "a": 2,
+      "vertices": 32768,
+      "root_ball_vertices": 25,
+      "first_difference": 8,
+      "derivative_differences": [
+        4,
+        2,
+        0
+      ]
+    },
+    {
+      "q": 3,
+      "W": 8,
+      "a": 3,
+      "vertices": 373248,
+      "root_ball_vertices": 25,
+      "first_difference": 8,
+      "derivative_differences": [
+        4,
+        2,
+        0
+      ]
+    },
+    {
+      "q": 3,
+      "W": 8,
+      "a": 4,
+      "vertices": 2097152,
+      "root_ball_vertices": 25,
+      "first_difference": 8,
+      "derivative_differences": [
+        4,
+        2,
+        0
+      ]
+    },
+    {
+      "q": 4,
+      "W": 10,
+      "a": 2,
+      "vertices": 64000,
+      "root_ball_vertices": 63,
+      "first_difference": 10,
+      "derivative_differences": [
+        4,
+        2,
+        0
+      ]
+    },
+    {
+      "q": 4,
+      "W": 10,
+      "a": 3,
+      "vertices": 729000,
+      "root_ball_vertices": 63,
+      "first_difference": 10,
+      "derivative_differences": [
+        4,
+        2,
+        0
+      ]
+    },
+    {
+      "q": 4,
+      "W": 10,
+      "a": 4,
+      "vertices": 4096000,
+      "root_ball_vertices": 63,
+      "first_difference": 10,
+      "derivative_differences": [
+        4,
+        2,
+        0
+      ]
+    },
+    {
+      "q": 5,
+      "W": 12,
+      "a": 2,
+      "vertices": 110592,
+      "root_ball_vertices": 129,
+      "first_difference": 12,
+      "derivative_differences": [
+        4,
+        2,
+        0
+      ]
+    },
+    {
+      "q": 5,
+      "W": 12,
+      "a": 3,
+      "vertices": 1259712,
+      "root_ball_vertices": 129,
+      "first_difference": 12,
+      "derivative_differences": [
+        4,
+        2,
+        0
+      ]
+    },
+    {
+      "q": 5,
+      "W": 12,
+      "a": 4,
+      "vertices": 7077888,
+      "root_ball_vertices": 129,
+      "first_difference": 12,
+      "derivative_differences": [
+        4,
+        2,
+        0
+      ]
+    },
+    {
+      "q": 6,
+      "W": 14,
+      "a": 2,
+      "vertices": 175616,
+      "root_ball_vertices": 231,
+      "first_difference": 14,
+      "derivative_differences": [
+        4,
+        2,
+        0
+      ]
+    },
+    {
+      "q": 6,
+      "W": 14,
+      "a": 3,
+      "vertices": 2000376,
+      "root_ball_vertices": 231,
+      "first_difference": 14,
+      "derivative_differences": [
+        4,
+        2,
+        0
+      ]
+    },
+    {
+      "q": 6,
+      "W": 14,
+      "a": 4,
+      "vertices": 11239424,
+      "root_ball_vertices": 231,
+      "first_difference": 14,
+      "derivative_differences": [
+        4,
+        2,
+        0
+      ]
+    },
+    {
+      "q": 7,
+      "W": 16,
+      "a": 2,
+      "vertices": 262144,
+      "root_ball_vertices": 377,
+      "first_difference": 16,
+      "derivative_differences": [
+        4,
+        2,
+        0
+      ]
+    },
+    {
+      "q": 7,
+      "W": 16,
+      "a": 3,
+      "vertices": 2985984,
+      "root_ball_vertices": 377,
+      "first_difference": 16,
+      "derivative_differences": [
+        4,
+        2,
+        0
+      ]
+    },
+    {
+      "q": 7,
+      "W": 16,
+      "a": 4,
+      "vertices": 16777216,
+      "root_ball_vertices": 377,
+      "first_difference": 16,
+      "derivative_differences": [
+        4,
+        2,
+        0
+      ]
+    },
+    {
+      "q": 8,
+      "W": 18,
+      "a": 2,
+      "vertices": 373248,
+      "root_ball_vertices": 575,
+      "first_difference": 18,
+      "derivative_differences": [
+        4,
+        2,
+        0
+      ]
+    },
+    {
+      "q": 8,
+      "W": 18,
+      "a": 3,
+      "vertices": 4251528,
+      "root_ball_vertices": 575,
+      "first_difference": 18,
+      "derivative_differences": [
+        4,
+        2,
+        0
+      ]
+    },
+    {
+      "q": 8,
+      "W": 18,
+      "a": 4,
+      "vertices": 23887872,
+      "root_ball_vertices": 575,
+      "first_difference": 18,
+      "derivative_differences": [
+        4,
+        2,
+        0
+      ]
+    },
+    {
+      "q": 9,
+      "W": 20,
+      "a": 2,
+      "vertices": 512000,
+      "root_ball_vertices": 833,
+      "first_difference": 20,
+      "derivative_differences": [
+        4,
+        2,
+        0
+      ]
+    },
+    {
+      "q": 9,
+      "W": 20,
+      "a": 3,
+      "vertices": 5832000,
+      "root_ball_vertices": 833,
+      "first_difference": 20,
+      "derivative_differences": [
+        4,
+        2,
+        0
+      ]
+    },
+    {
+      "q": 9,
+      "W": 20,
+      "a": 4,
+      "vertices": 32768000,
+      "root_ball_vertices": 833,
+      "first_difference": 20,
+      "derivative_differences": [
+        4,
+        2,
+        0
+      ]
+    },
+    {
+      "q": 10,
+      "W": 22,
+      "a": 2,
+      "vertices": 681472,
+      "root_ball_vertices": 1159,
+      "first_difference": 22,
+      "derivative_differences": [
+        4,
+        2,
+        0
+      ]
+    },
+    {
+      "q": 10,
+      "W": 22,
+      "a": 3,
+      "vertices": 7762392,
+      "root_ball_vertices": 1159,
+      "first_difference": 22,
+      "derivative_differences": [
+        4,
+        2,
+        0
+      ]
+    },
+    {
+      "q": 10,
+      "W": 22,
+      "a": 4,
+      "vertices": 43614208,
+      "root_ball_vertices": 1159,
+      "first_difference": 22,
+      "derivative_differences": [
+        4,
+        2,
+        0
+      ]
+    }
+  ],
+  "deck": [
+    {
+      "W": 6,
+      "tested_connected_patterns": 31,
+      "cycle_hom_difference_per_root": [
+        4,
+        2,
+        0
+      ]
+    },
+    {
+      "W": 8,
+      "tested_connected_patterns": 31,
+      "cycle_hom_difference_per_root": [
+        4,
+        2,
+        0
+      ]
+    },
+    {
+      "W": 10,
+      "tested_connected_patterns": 31,
+      "cycle_hom_difference_per_root": [
+        4,
+        2,
+        0
+      ]
+    }
+  ],
+  "scaling": {
+    "shapes": [
+      [
+        10,
+        10,
+        40960
+      ],
+      [
+        10,
+        640,
+        640
+      ],
+      [
+        160,
+        160,
+        160
+      ]
+    ],
+    "vertices": 4096000,
+    "rho": "1/10",
+    "mean_off_diagonal": "1/6826665",
+    "rank_centered": 4095999,
+    "participation_ratio_exact": "2184531626667/565333",
+    "participation_ratio": 3864150.202919341,
+    "ball_volumes": [
+      {
+        "r": 1,
+        "counts": [
+          7,
+          7,
+          7
+        ]
+      },
+      {
+        "r": 2,
+        "counts": [
+          25,
+          25,
+          25
+        ]
+      },
+      {
+        "r": 4,
+        "counts": [
+          129,
+          129,
+          129
+        ]
+      },
+      {
+        "r": 10,
+        "counts": [
+          1100,
+          1330,
+          1561
+        ]
+      },
+      {
+        "r": 20,
+        "counts": [
+          3100,
+          6530,
+          11521
+        ]
+      },
+      {
+        "r": 40,
+        "counts": [
+          7100,
+          28930,
+          88641
+        ]
+      },
+      {
+        "r": 60,
+        "counts": [
+          11100,
+          67330,
+          295361
+        ]
+      }
+    ],
+    "rows": [
+      {
+        "t": 0.1,
+        "systems": [
+          {
+            "dimension": 1.0805960273113009,
+            "return_probability": 0.5654832134099287
+          },
+          {
+            "dimension": 1.0805960273113033,
+            "return_probability": 0.5654832134099262
+          },
+          {
+            "dimension": 1.0805960273113053,
+            "return_probability": 0.5654832134099246
+          }
+        ]
+      },
+      {
+        "t": 1,
+        "systems": [
+          {
+            "dimension": 3.626694803178626,
+            "return_probability": 0.029363030962016624
+          },
+          {
+            "dimension": 3.6266994538052586,
+            "return_probability": 0.02936302318979798
+          },
+          {
+            "dimension": 3.6267041044319046,
+            "return_probability": 0.029363015417581097
+          }
+        ]
+      },
+      {
+        "t": 3,
+        "systems": [
+          {
+            "dimension": 3.129165197967282,
+            "return_probability": 0.004638762977570777
+          },
+          {
+            "dimension": 3.1421151206311606,
+            "return_probability": 0.004633808928415582
+          },
+          {
+            "dimension": 3.1550650432950524,
+            "return_probability": 0.004628860170024951
+          }
+        ]
+      },
+      {
+        "t": 10,
+        "systems": [
+          {
+            "dimension": 1.6553959054370266,
+            "return_probability": 0.0009783089453787393
+          },
+          {
+            "dimension": 2.347467479330076,
+            "return_probability": 0.0008414138897796835
+          },
+          {
+            "dimension": 3.0395390532231463,
+            "return_probability": 0.0007236745991728386
+          }
+        ]
+      },
+      {
+        "t": 30,
+        "systems": [
+          {
+            "dimension": 1.0052054937642536,
+            "return_probability": 0.0005161372808485913
+          },
+          {
+            "dimension": 2.0089597245245416,
+            "return_probability": 0.00026638082359990625
+          },
+          {
+            "dimension": 3.0127139552848448,
+            "return_probability": 0.00013748036775235208
+          }
+        ]
+      },
+      {
+        "t": 100,
+        "systems": [
+          {
+            "dimension": 1.0012562993426044,
+            "return_probability": 0.0002822715994911173
+          },
+          {
+            "dimension": 2.002512598685185,
+            "return_probability": 7.967725587927457e-05
+          },
+          {
+            "dimension": 3.00376889802777,
+            "return_probability": 2.2490626460105938e-05
+          }
+        ]
+      },
+      {
+        "t": 300,
+        "systems": [
+          {
+            "dimension": 1.0004173629258595,
+            "return_probability": 0.00016290146656305928
+          },
+          {
+            "dimension": 2.0008347258517225,
+            "return_probability": 2.653688780839556e-05
+          },
+          {
+            "dimension": 3.001251936458737,
+            "return_probability": 4.3228979576844e-06
+          }
+        ]
+      },
+      {
+        "t": 1000,
+        "systems": [
+          {
+            "dimension": 1.0001250625488862,
+            "return_probability": 8.921178276439605e-05
+          },
+          {
+            "dimension": 2.0002501250977884,
+            "return_probability": 7.958742184001776e-06
+          },
+          {
+            "dimension": 2.873100316939679,
+            "return_probability": 7.171284127712396e-07
+          }
+        ]
+      },
+      {
+        "t": 3000,
+        "systems": [
+          {
+            "dimension": 1.0000416736129272,
+            "return_probability": 5.150430002092915e-05
+          },
+          {
+            "dimension": 2.0000833472254547,
+            "return_probability": 2.6526929206458395e-06
+          },
+          {
+            "dimension": 0.533322431446684,
+            "return_probability": 2.587732009411392e-07
+          }
+        ]
+      },
+      {
+        "t": 10000,
+        "systems": [
+          {
+            "dimension": 1.0000125006250646,
+            "return_probability": 2.8209655491591223e-05
+          },
+          {
+            "dimension": 1.9970984089817276,
+            "return_probability": 7.958984162079881e-07
+          },
+          {
+            "dimension": 3.72167892034421e-05,
+            "return_probability": 2.441409196356872e-07
+          }
+        ]
+      }
+    ]
+  },
+  "checks": {
+    "entropy second coefficient": 512,
+    "entropy fourth coefficient": 512,
+    "maxent SPD": 1054,
+    "precision sparsity": 1054,
+    "flow solved": 20,
+    "flow SPD": 2020,
+    "flow fixed diagonal/edges": 2020,
+    "flow entropy monotone": 20,
+    "flow target": 20,
+    "shortest paths": 78,
+    "same size": 81,
+    "same rooted balls": 81,
+    "same return derivatives": 378,
+    "first return difference": 27,
+    "rooted hom counts up to 5": 93,
+    "deck first distinguishing cycle": 3,
+    "dimension plateau": 9,
+    "correlation positive definite bound": 1,
+    "same local ball volumes": 3
+  },
+  "total_checks": 7986
+}
