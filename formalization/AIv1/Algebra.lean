@@ -11,6 +11,13 @@ theorem overlap_identity {E C : Type*} [Fintype E] [Fintype C]
   calc
     (∑ e, (∑ c, a e c)^2) = ∑ e, ∑ c, ∑ d, a e c * a e d := by
       simp only [pow_two, Finset.sum_mul, Finset.mul_sum]
+      apply Finset.sum_congr rfl
+      intro e _
+      apply Finset.sum_congr rfl
+      intro c _
+      apply Finset.sum_congr rfl
+      intro d _
+      exact mul_comm _ _
     _ = ∑ c, ∑ e, ∑ d, a e c * a e d := Finset.sum_comm
     _ = ∑ c, ∑ d, ∑ e, a e c * a e d := by
       apply Finset.sum_congr rfl
