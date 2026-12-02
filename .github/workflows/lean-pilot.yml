@@ -14,10 +14,22 @@ jobs:
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
-      - uses: leanprover/lean-action@v1
-        with:
-          lake-package-directory: formalization
-          build: 'true'
+      - name: Install elan and resolve Lake dependencies
+        working-directory: formalization
+        run: |
+          set -euxo pipefail
+          curl -fsSL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh -o "$RUNNER_TEMP/elan-init.sh"
+          sh "$RUNNER_TEMP/elan-init.sh" -y --default-toolchain none
+          export PATH="$HOME/.elan/bin:$PATH"
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+          lean --version
+          lake update
+      - name: Build Lean proofs
+        working-directory: formalization
+        run: |
+          set -o pipefail
+          lake exe cache get
+          lake build 2>&1 | tee build.log
       - name: Record axioms
         working-directory: formalization
         run: |
@@ -29,5 +41,6 @@ jobs:
         with:
           name: lean-audit
           path: |
+            formalization/build.log
             formalization/axioms.log
             formalization/lake-manifest.json
