@@ -1,4 +1,4 @@
-# Audit status — v0.3 (2026-12-01)
+# Audit status — v0.4 (2026-12-02)
 
 AI-assisted independent reproduction is not human peer review. Original working notes are preserved rather than silently revised.
 
@@ -15,3 +15,7 @@ AI-assisted independent reproduction is not human peer review. Original working 
 | Ihara note v0.2 | [Draft and verifier](papers/ihara-entropy/README.md) | Bibliography corrected; two exact finite censuses. Originality, full signed-zeta literature review and human review pending. |
 
 Priority remains open: compare XX with Csikvári–Szegedy and signed zeta literature; compare XXII with existing Peres graph/cohomology/coding results. No claim about integer primes, physical dimensionality, gravity or consciousness.
+
+## Graph-zeta supplement
+
+See [the consolidated supplement](extensions/graph-zeta/README.md) and its [curated archive](archive/2026-12-02-graph-zeta-addendum.zip). Independent AI-assisted checks reproduce the scalar and quaternionic theta determinants, distinguish the known signed orthogonal witness, and correct the original tautological K4 consistency test (729 assignments, 201 switching classes, 12 orbits and 12 zetas in the tested base). Original selected scripts and outputs are preserved with provenance digests. The candidate Lean lemmas in the supplement have not been compiled. Human review and exhaustive novelty assessment remain pending.

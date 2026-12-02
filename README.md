@@ -1,7 +1,7 @@
 # Relational geometry and observability
 
 **Metric ambiguity, correlation geometry, holonomy and spectral observability**  
-Working research v0.3 · 2026-12-01 · not peer reviewed
+Working research v0.4 · 2026-12-02 · not peer reviewed
 
 This project asks which relational observations determine geometry, and which dynamics can select a geometric dimension. It consolidates AIv1 phases XVI–XXIII (including XVI.1 and the origins pilot). It is a mathematical and computational investigation, not a theory of emergent physical spacetime or gravity.
 
@@ -25,6 +25,10 @@ This project asks which relational observations determine geometry, and which dy
 ## Mathematical note
 
 [Cycle-overlap corrections to signed Ihara zeta bounds for Gaussian maximum-determinant completions — working draft v0.2](papers/ihara-entropy/note.pdf) ([source](papers/ihara-entropy/note.tex), [verification](papers/ihara-entropy/README.md)). The exact finite census covers 4518 tree-gauge signings of connected cyclic simple graphs up to six vertices, grouped by (edge count, signed zeta). The single exceptional pair is minimal and unique up to switching and isomorphism within that range; the other 68 ambiguous groups have equal signed 2-cores. The paper is independent of the exploratory geometry and physical motivation. No priority claim or human peer review.
+
+## Graph-zeta observability supplement (v0.4)
+
+[Scale holonomy, homometry and quaternionic graph zetas](extensions/graph-zeta/README.md) ([reproducibility archive](archive/2026-12-02-graph-zeta-addendum.zip)). The supplement preserves the core phases and adds exact scale-holonomy and weighted theta-graph identities, a finite K4 switching census, an orthogonal signed-graph control and a quaternionic chirality witness. It explicitly distinguishes the known Bloom homometric pair and McKee–Smyth signed graphs from the particular observer comparisons; priority is not claimed. Independent AI-assisted audits support the examples. The candidate Lean files in this supplement are uncompiled, and nonunitary gains are not covariance data in the earlier maxdet model.
 
 ## Core definitions
 
@@ -51,6 +55,8 @@ Regge calculus and angle deficits, Euclidean distance geometry (Schoenberg), the
 
 - [modular-homometry](https://github.com/sgarcia87/modular-homometry): modular composition profiles, exact catalogue constructions, optical selectivity and ABC stacks.
 - [cosmological-homometry](https://github.com/sgarcia87/cosmological-homometry): inverse problems on prescribed FLRW backgrounds.
+
+- [spectral-detection-horizons](https://github.com/sgarcia87/spectral-detection-horizons): conditional Toeplitz detection horizons for an artificial off-critical zero quartet. This is a separate spectral-observability problem, not an equivalence with graph zetas.
 
 These are conceptually related projects with independent hypotheses and proofs, not code dependencies or a unified physical theory.
 

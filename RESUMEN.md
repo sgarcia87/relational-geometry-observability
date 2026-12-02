@@ -1,4 +1,4 @@
-# Resumen · v0.3
+# Resumen · v0.4
 
 Esta línea estudia cómo la organización compatible de relaciones determina la geometría accesible a un observador. Conserva las fases XVI–XXIII, incluida XVI.1 y el piloto de orígenes con sus notas, programas y datos originales. No propone una nueva teoría gravitatoria.
 
@@ -17,3 +17,6 @@ Consultar [estado de auditorías](AUDIT_STATUS.md). No se ha establecido una teo
 
 - **XXIII:** compartir conclusiones locales aporta 0 de los 13 bits; compartir transportes calibrados permite recuperarlos con siete centros bajo el protocolo de bolas de radio uno. 312 coaliciones mínimas, dos órbitas (288 y 24). Siete mide coste de acceso; 31 aristas es un testigo suficiente voraz, no el mínimo demostrado.
 - **Nota Ihara v0.2:** [PDF](papers/ihara-entropy/note.pdf), [código y alcance](papers/ihara-entropy/README.md). Censo exacto: 4518 signaturas, 1043 grupos, 69 ambiguos, 68 con núcleos equivalentes, un contraejemplo. Pendiente de revisión humana y evaluación de prioridad.
+
+- **Suplemento v0.4:** [holonomías de escala y zetas de grafos](extensions/graph-zeta/README.md). Identidades exactas para anillos y redes theta, homometría escalar, ejemplos cuaterniónicos con quiralidad invisible a la zeta y control de adyacencias firmadas ortogonales. La pareja de Bloom y los grafos de McKee–Smyth son antecedentes conocidos. Se incluyen códigos y auditorías seleccionados, no documentos privados. No se afirma una nueva teoría física ni prioridad bibliográfica. Los lemas Lean del suplemento siguen sin compilar.
+- **Trabajo hermano:** [spectral-detection-horizons](https://github.com/sgarcia87/spectral-detection-horizons), sobre horizontes de detección de Toeplitz bajo hipótesis explícitas; no es una demostración de RH ni una equivalencia con la zeta de Ihara.

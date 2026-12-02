@@ -27,3 +27,7 @@ See the original notes for detailed references and caveats. The update does not 
 
 - [Group synchronization and observational protocol references](phases/10-observers/README.md).
 - [Revised bibliography and exact classification](papers/ihara-entropy/note.tex): Bass (1992), Cooper (2009), Li–Hou–Wang (2024), Watanabe–Fukumizu (2009), Csikvári–Szegedy (2023).
+
+## Graph-zeta supplement v0.4
+
+See [the references in the supplement](extensions/graph-zeta/README.md): Bloom (1977), Rosenblatt–Seymour (1982), Nussbaum (1986), McKee–Smyth (2007), and Konno–Mitsuhashi–Sato (2016). The identified known witnesses and determinant methods are not claimed as new. Bibliographic priority for the specific observer constructions remains open.
