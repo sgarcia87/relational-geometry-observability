@@ -49,7 +49,7 @@ The XVIII run is a reconstructed protocol after an interrupted response; the ret
 
 ## Scope and prior art
 
-Regge calculus and angle deficits, Euclidean distance geometry (Schoenberg), the unsigned incidence/signless Laplacian rank identity, Spinoza–West's deck theorem and replicator dynamics are known mathematics. The notes state their applications and particular witnesses without claiming priority. See [REFERENCES.md](REFERENCES.md) and [RESUMEN.md](RESUMEN.md). The maxdet/Ihara connection has explicit prior art in Csikvári–Szegedy (2023); see XX. The matrix witness in XXI is a reducible lift, not an irreducible noncommutative example. The signed six-vertex witness and finite minimality/uniqueness classification are exact for the observer (edge count, signed zeta), as established in the subsequent audits and standalone note. No human peer review or license selected. The earlier gravitational research III–XVI.1 remains a separate exploratory line; this snapshot does not contain its full consolidation or private correspondence.
+Regge calculus and angle deficits, Euclidean distance geometry (Schoenberg), the unsigned incidence/signless Laplacian rank identity, Spinoza–West's deck theorem and replicator dynamics are known mathematics. The notes state their applications and particular witnesses without claiming priority. See [REFERENCES.md](REFERENCES.md) and [RESUMEN.md](RESUMEN.md). The maxdet/Ihara connection has explicit prior art in Csikvári–Szegedy (2023); see XX. The matrix witness in XXI is a reducible lift, not an irreducible noncommutative example. The signed six-vertex witness and finite minimality/uniqueness classification are exact for the observer (edge count, signed zeta), as established in the subsequent audits and standalone note. No human peer review. No general open-source license is granted. The earlier gravitational research III–XVI.1 remains a separate exploratory line; this snapshot does not contain its full consolidation or private correspondence.
 
 ## Companion repositories
 
@@ -61,3 +61,7 @@ Regge calculus and angle deficits, Euclidean distance geometry (Schoenberg), the
 These are conceptually related projects with independent hypotheses and proofs, not code dependencies or a unified physical theory.
 
 Research direction: Sergi Garcia Mecinas. AI-assisted derivations, computations and cross-checks: ChatGPT and Claude. The author is responsible for review and any subsequent publication.
+
+## Copyright and reuse
+
+**All rights reserved.** See [LICENSE.md](LICENSE.md) for the rights notice, third-party and legal exceptions, and the absence of a general reuse license. Academic citation is welcome; this is a public research repository, not a grant of open-source rights.
