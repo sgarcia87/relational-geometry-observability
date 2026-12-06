@@ -1,7 +1,7 @@
 # Relational geometry and observability
 
 **Metric ambiguity, correlation geometry, holonomy and spectral observability**  
-Working research v0.4 · 2026-12-02 · not peer reviewed
+Working research v0.5 · 2026-12-06 · not peer reviewed
 
 This project asks which relational observations determine geometry, and which dynamics can select a geometric dimension. It consolidates AIv1 phases XVI–XXIII (including XVI.1 and the origins pilot). It is a mathematical and computational investigation, not a theory of emergent physical spacetime or gravity.
 
@@ -29,6 +29,10 @@ This project asks which relational observations determine geometry, and which dy
 ## Graph-zeta observability supplement (v0.4)
 
 [Scale holonomy, homometry and quaternionic graph zetas](extensions/graph-zeta/README.md) ([reproducibility archive](archive/2026-12-02-graph-zeta-addendum.zip)). The supplement preserves the core phases and adds exact scale-holonomy and weighted theta-graph identities, a finite K4 switching census, an orthogonal signed-graph control and a quaternionic chirality witness. It explicitly distinguishes the known Bloom homometric pair and McKee–Smyth signed graphs from the particular observer comparisons; priority is not claimed. Independent AI-assisted audits support the examples. The candidate Lean files in this supplement are uncompiled, and nonunitary gains are not covariance data in the earlier maxdet model.
+
+## Nonlinear observability supplement (v0.5)
+
+[Point states, moment data and sign couplings](extensions/nonlinear-observability/README.md) distinguishes point-state fibres, separate expectation data and joint pushforward laws. It gives exact magnitude/sign kernel criteria for real monomial observers and a complete component-sign classification for quadratic graph observations including zeros. Q12 controls show that all pair means can agree while a fourth-order expectation differs; the full joint law of those pairs is strictly stronger. The verifier also checks one representative homometric stacking witness from IA_m M7. Run `python extensions/nonlinear-observability/verify.py`. These are classical mathematical reductions applied to explicit models, with finite independent calculations and a preliminary literature map; general nonlinear field observability, physical validation and priority remain open. The ten original phases and earlier supplement are unchanged.
 
 ## Core definitions
 
